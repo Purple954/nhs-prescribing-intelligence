@@ -1,0 +1,43 @@
+version: 2
+
+sources:
+  - name: bronze
+    schema: bronze
+    description: Raw prescribing data loaded by the Python ingestion pipeline.
+    tables:
+      - name: bronze_prescribing_raw
+        description: >
+          Monthly NHS BSA Prescription Cost Analysis data loaded verbatim from
+          the NHSBSA open data portal. All columns are VARCHAR; no transformations
+          have been applied. One row per dispensing ICB × BNF product × month
+          from the source CSV.
+        columns:
+          - name: ICB_CODE
+            description: ICB ODS code (three-character, e.g. QHG).
+            tests:
+              - not_null
+          - name: BNF_CODE
+            description: Full BNF product code.
+            tests:
+              - not_null
+          - name: _source_month
+            description: Ingestion month in YYYY-MM format, added by the Python loader.
+            tests:
+              - not_null
+
+models:
+  - name: bronze_prescribing_raw
+    description: >
+      Passthrough view over the raw loaded table (or the CI seed when
+      use_ci_seed=true). Applies no transformations — all downstream cleaning
+      happens in the silver layer.
+    columns:
+      - name: ICB_CODE
+        tests:
+          - not_null
+      - name: BNF_CODE
+        tests:
+          - not_null
+      - name: _source_month
+        tests:
+          - not_null

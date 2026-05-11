@@ -1,0 +1,1001 @@
+ICB_CODE,ICB_NAME,BNF_CHEMICAL_SUBSTANCE,CHEMICAL_SUBSTANCE_BNF_DESCR,BNF_CODE,BNF_DESCRIPTION,BNF_CHAPTER_PLUS_CODE,TOTAL_ITEMS,TOTAL_QUANTITY,ACTUAL_COST,NIC,UNIDENTIFIED,_source_month
+QUA,NHS Black Country ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,2056,71960,22576.5,23128.11,0,2023-05
+QYG,NHS Lancashire and South Cumbria ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,310,8680,2314.02,2351.74,0,2023-07
+QOP,NHS South Yorkshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,4514,185074,80385.66,79957.41,0,2023-04
+QHG,NHS Greater Manchester ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2837,102132,36501.83,35527.22,0,2023-07
+QOC,NHS Hampshire and Isle of Wight ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3162,98022,90158.01,91010.11,0,2023-02
+QM7,NHS Hertfordshire and West Essex ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,4442,137702,343298.06,345818.36,0,2023-08
+QJG,NHS Suffolk and North East Essex ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4779,162486,262168.71,269513.09,0,2023-06
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,1957,107635,15775.72,15988.72,0,2023-02
+QYY,NHS Surrey Heartlands ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2960,100640,160717.99,158795.11,0,2023-06
+QE1,NHS Cheshire and Merseyside ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4425,225675,86800.24,86997.24,0,2023-03
+QSH,NHS Norfolk and Waveney ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2706,146124,161954.04,166387.22,0,2023-04
+QWO,NHS West Yorkshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2243,67290,39046.52,38035.74,0,2023-07
+QUE,NHS Thames Valley ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,3291,184296,240215.68,240810.21,0,2023-08
+QM7,NHS Hertfordshire and West Essex ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4648,209160,98538.09,98040.52,0,2023-04
+QMF,NHS North West London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1183,52052,47483.98,46766.26,0,2023-04
+QUA,NHS Black Country ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,3508,164876,18027.96,18156.93,0,2023-03
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,4582,252010,349220.93,345483.83,0,2023-05
+QUA,NHS Black Country ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2836,87916,65419.78,66789.67,0,2023-05
+QHG,NHS Greater Manchester ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,1513,66572,112933.73,110477.69,0,2023-09
+QMM,NHS Cambridgeshire and Peterborough ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,1679,53728,49307.19,50329.23,0,2023-10
+QHG,NHS Greater Manchester ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4052,113456,36321.83,36622.91,0,2023-06
+QMM,NHS Cambridgeshire and Peterborough ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2023,113288,89585.62,91908.57,0,2023-01
+QJK,NHS Devon ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1080,34560,58568.49,57039.22,0,2023-09
+QK1,NHS Herefordshire and Worcestershire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3516,119544,265311.98,261309.78,0,2023-09
+QT1,NHS Nottingham and Nottinghamshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3109,130578,223131.83,223783.23,0,2023-07
+QNX,NHS Northamptonshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2819,78932,130641.13,132791.44,0,2023-02
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,532,18620,2836.13,2918.17,0,2023-02
+QOC,NHS Hampshire and Isle of Wight ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1999,71964,105213.66,107049.1,0,2023-09
+QHL,NHS Birmingham and Solihull ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3922,137270,250810.24,246266.66,0,2023-10
+QT1,NHS Nottingham and Nottinghamshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3581,139659,121312.72,121553.22,0,2023-02
+QF7,NHS Humber and North Yorkshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3348,170748,93076.91,91100.01,0,2023-01
+QNX,NHS Northamptonshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,4443,186606,49254.92,50208.41,0,2023-04
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,3680,195040,254398.05,253632.2,0,2023-02
+QF7,NHS Humber and North Yorkshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,814,42328,54172.61,55279.38,0,2023-01
+QJK,NHS Devon ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3335,186760,15841.99,15957.87,0,2023-04
+QXU,NHS South West London ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2386,97826,134877.73,133037.78,0,2023-08
+QJK,NHS Devon ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2480,84320,193112.81,192199.7,0,2023-04
+QF7,NHS Humber and North Yorkshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,460,21160,18012.01,17569.89,0,2023-01
+QK1,NHS Herefordshire and Worcestershire ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,706,38830,10613.04,10552.87,0,2023-09
+QNX,NHS Northamptonshire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4716,165060,212576.05,218613.16,0,2023-02
+QYG,NHS Lancashire and South Cumbria ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4680,205920,117064.0,118768.81,0,2023-10
+QUE,NHS Thames Valley ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,3292,105344,174880.34,177004.42,0,2023-05
+QUE,NHS Thames Valley ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3804,178788,312894.58,303850.24,0,2023-01
+QE1,NHS Cheshire and Merseyside ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,4194,150984,44399.76,44805.68,0,2023-04
+QE1,NHS Cheshire and Merseyside ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2384,78672,83921.55,83704.5,0,2023-06
+QMM,NHS Cambridgeshire and Peterborough ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,114,5586,7364.34,7454.07,0,2023-09
+QNQ,NHS North East and North Cumbria ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,995,55720,8636.4,8608.91,0,2023-05
+QSH,NHS Norfolk and Waveney ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,1775,88750,49354.7,48805.64,0,2023-10
+QM7,NHS Hertfordshire and West Essex ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2107,117992,148972.32,153098.64,0,2023-08
+QKK,NHS South East London ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,79,3002,4915.39,4875.28,0,2023-01
+QM7,NHS Hertfordshire and West Essex ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4569,228450,151982.77,156589.61,0,2023-08
+QE1,NHS Cheshire and Merseyside ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,345,18630,10244.3,10212.12,0,2023-09
+QKK,NHS South East London ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2575,100425,188507.0,185216.2,0,2023-01
+QWO,NHS West Yorkshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2094,102606,17700.43,17407.86,0,2023-04
+QRV,NHS North Central London ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1989,109395,26492.11,26023.86,0,2023-03
+QMJ,NHS Derby and Derbyshire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,1519,77469,114258.82,112355.17,0,2023-01
+QRV,NHS North Central London ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1354,71762,75467.27,76002.9,0,2023-05
+QWO,NHS West Yorkshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1684,90936,122631.31,123747.57,0,2023-04
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1632,65280,43906.83,42967.51,0,2023-01
+QSH,NHS Norfolk and Waveney ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,3324,162876,261480.54,260913.59,0,2023-09
+QOP,NHS South Yorkshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1512,69552,114795.36,116433.82,0,2023-05
+QNQ,NHS North East and North Cumbria ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2881,146931,180625.53,181317.5,0,2023-07
+QH8,NHS Mid and South Essex ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4773,162282,98841.84,97618.96,0,2023-07
+QHG,NHS Greater Manchester ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,1664,64896,59057.8,57508.94,0,2023-09
+QOC,NHS Hampshire and Isle of Wight ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1070,54570,77087.63,77054.7,0,2023-06
+QRV,NHS North Central London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2472,111240,25266.99,25388.17,0,2023-07
+QXU,NHS South West London ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4712,174344,156424.63,153353.95,0,2023-10
+QMM,NHS Cambridgeshire and Peterborough ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3571,189263,167379.42,165840.04,0,2023-04
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1800,79200,69876.08,68233.64,0,2023-08
+QK1,NHS Herefordshire and Worcestershire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4272,209328,214330.06,216470.67,0,2023-05
+QNX,NHS Northamptonshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,1681,53792,3395.92,3448.72,0,2023-04
+QWE,NHS Dorset ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3780,154980,269227.68,268010.84,0,2023-02
+QXU,NHS South West London ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2048,65536,104367.99,107558.98,0,2023-07
+QNQ,NHS North East and North Cumbria ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,1490,78970,114318.86,114195.82,0,2023-04
+QF7,NHS Humber and North Yorkshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,1044,43848,11203.14,11226.96,0,2023-04
+QUE,NHS Thames Valley ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4185,171585,278944.38,278145.46,0,2023-10
+QK1,NHS Herefordshire and Worcestershire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2173,112996,43500.08,43143.73,0,2023-08
+QJK,NHS Devon ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,3653,109590,205307.42,208630.99,0,2023-05
+QOC,NHS Hampshire and Isle of Wight ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,710,22720,8566.92,8627.47,0,2023-09
+QGH,NHS Coventry and Warwickshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,3448,141368,91313.96,91501.04,0,2023-02
+QF7,NHS Humber and North Yorkshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,3240,181440,204947.84,199605.65,0,2023-07
+QOP,NHS South Yorkshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3957,110796,294850.63,298456.96,0,2023-07
+QXU,NHS South West London ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4523,239719,214797.3,218460.37,0,2023-09
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,4028,112784,126823.65,125551.51,0,2023-07
+QMF,NHS North West London ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,1095,51465,47983.88,46840.24,0,2023-08
+QOP,NHS South Yorkshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1161,63855,41786.27,42945.05,0,2023-07
+QXU,NHS South West London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,3774,143412,104474.96,102148.19,0,2023-04
+QSH,NHS Norfolk and Waveney ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,720,30960,1189.89,1187.08,0,2023-05
+QVV,NHS Kent and Medway ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,379,19708,962.73,977.55,0,2023-02
+QOP,NHS South Yorkshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2004,64128,74267.81,76026.81,0,2023-03
+QJM,NHS Lincolnshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3071,101343,153121.89,148976.75,0,2023-05
+QUA,NHS Black Country ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,935,43010,1989.15,2011.85,0,2023-05
+QXU,NHS South West London ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,672,30912,37431.83,37148.22,0,2023-04
+QNQ,NHS North East and North Cumbria ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,1041,55173,83325.72,81936.24,0,2023-10
+QVV,NHS Kent and Medway ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3085,92550,123832.54,125023.53,0,2023-07
+QRV,NHS North Central London ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3601,140439,186844.33,183230.58,0,2023-02
+QGH,NHS Coventry and Warwickshire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4324,207552,95476.0,93742.52,0,2023-03
+QWE,NHS Dorset ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4903,176508,124817.46,126753.02,0,2023-07
+QYG,NHS Lancashire and South Cumbria ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2047,106444,76714.73,76210.23,0,2023-08
+QXU,NHS South West London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,4099,225445,106775.5,106855.32,0,2023-01
+QVV,NHS Kent and Medway ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2340,131040,114242.08,111694.72,0,2023-06
+QHG,NHS Greater Manchester ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,751,26285,43253.45,43283.11,0,2023-04
+QNX,NHS Northamptonshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3721,197213,5430.77,5498.66,0,2023-08
+QMF,NHS North West London ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,4814,187746,182854.27,182515.65,0,2023-05
+QKK,NHS South East London ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2932,146600,105353.92,106590.65,0,2023-06
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2634,81654,160844.27,156607.62,0,2023-04
+QMJ,NHS Derby and Derbyshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,4016,144576,239565.54,232905.28,0,2023-04
+QJG,NHS Suffolk and North East Essex ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2476,86660,70791.62,71641.57,0,2023-04
+QHL,NHS Birmingham and Solihull ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,496,22320,11936.9,11627.09,0,2023-01
+QJK,NHS Devon ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4752,175824,178059.8,178698.09,0,2023-01
+QMJ,NHS Derby and Derbyshire ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3963,122853,259160.82,260714.04,0,2023-05
+QE1,NHS Cheshire and Merseyside ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1292,41344,86123.98,83864.05,0,2023-01
+QYG,NHS Lancashire and South Cumbria ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,4621,240292,155009.91,154121.0,0,2023-02
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3740,157080,89704.8,89230.85,0,2023-07
+QKK,NHS South East London ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,543,25521,40706.35,41709.29,0,2023-10
+QJM,NHS Lincolnshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,715,23595,13817.61,13774.64,0,2023-05
+QK1,NHS Herefordshire and Worcestershire ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3740,187000,175593.12,177820.22,0,2023-07
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3769,113070,212652.72,207378.13,0,2023-05
+QT1,NHS Nottingham and Nottinghamshire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4511,157885,239608.46,233877.37,0,2023-02
+QGH,NHS Coventry and Warwickshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1409,74677,35290.96,34771.56,0,2023-01
+QJG,NHS Suffolk and North East Essex ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3889,194450,94324.49,94879.49,0,2023-02
+QSH,NHS Norfolk and Waveney ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,4095,171990,25991.36,26729.31,0,2023-09
+QKK,NHS South East London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2101,58828,15971.86,15541.14,0,2023-10
+QOP,NHS South Yorkshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,379,19708,22898.71,22939.31,0,2023-10
+QSL,NHS Somerset ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,4845,198645,246097.26,246219.5,0,2023-03
+QYG,NHS Lancashire and South Cumbria ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3395,129010,85355.73,87429.92,0,2023-06
+QK1,NHS Herefordshire and Worcestershire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,4108,151996,216588.63,217890.06,0,2023-07
+QWO,NHS West Yorkshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2626,94536,70011.99,68091.07,0,2023-02
+QMF,NHS North West London ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,4494,188748,146044.54,148834.45,0,2023-01
+QYY,NHS Surrey Heartlands ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3671,190892,15288.79,15505.5,0,2023-08
+QHL,NHS Birmingham and Solihull ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,4020,124620,9750.29,9674.81,0,2023-08
+QNX,NHS Northamptonshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4562,127736,196829.64,201753.94,0,2023-05
+QUA,NHS Black Country ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1311,56373,96603.81,97825.48,0,2023-02
+QSH,NHS Norfolk and Waveney ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,3918,137130,140330.74,143387.98,0,2023-08
+QT1,NHS Nottingham and Nottinghamshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1168,64240,6740.2,6631.7,0,2023-09
+QRV,NHS North Central London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2238,120852,691.77,682.51,0,2023-09
+QJK,NHS Devon ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4462,191866,123872.32,123487.65,0,2023-08
+QXU,NHS South West London ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1595,79750,30378.18,30593.0,0,2023-06
+QRV,NHS North Central London ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3924,196200,284734.35,286777.97,0,2023-06
+QGH,NHS Coventry and Warwickshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1084,47696,82875.3,83719.22,0,2023-01
+QNQ,NHS North East and North Cumbria ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4358,183036,5656.5,5779.9,0,2023-02
+QGH,NHS Coventry and Warwickshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2221,84398,110142.72,110824.4,0,2023-08
+QYG,NHS Lancashire and South Cumbria ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,3163,120194,162413.04,158723.31,0,2023-09
+QJK,NHS Devon ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,610,21350,31601.62,30823.16,0,2023-01
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,856,44512,44401.28,43430.4,0,2023-07
+QSL,NHS Somerset ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,287,8323,7268.16,7467.03,0,2023-05
+QVV,NHS Kent and Medway ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1242,43470,53043.91,52834.91,0,2023-07
+QMJ,NHS Derby and Derbyshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,696,32712,48845.68,48497.34,0,2023-03
+QNX,NHS Northamptonshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1222,42770,44481.42,45147.86,0,2023-10
+QM7,NHS Hertfordshire and West Essex ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,2406,117894,102625.49,105318.3,0,2023-08
+QVV,NHS Kent and Medway ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3525,176250,72258.73,70792.04,0,2023-05
+QT1,NHS Nottingham and Nottinghamshire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,923,32305,27978.25,28217.04,0,2023-08
+QJG,NHS Suffolk and North East Essex ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3292,118512,2513.08,2459.21,0,2023-01
+QF7,NHS Humber and North Yorkshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2394,124488,154028.99,153045.84,0,2023-08
+QVV,NHS Kent and Medway ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2103,103047,129210.58,127169.73,0,2023-04
+QHL,NHS Birmingham and Solihull ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2580,136740,91565.26,91130.17,0,2023-01
+QHL,NHS Birmingham and Solihull ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2726,139026,89142.68,90772.25,0,2023-05
+QYY,NHS Surrey Heartlands ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2282,123228,30980.88,30229.88,0,2023-09
+QWE,NHS Dorset ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,993,41706,74847.09,76495.93,0,2023-06
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,3046,91380,187115.98,192737.14,0,2023-09
+QUA,NHS Black Country ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2197,101062,67662.87,67105.03,0,2023-06
+QYY,NHS Surrey Heartlands ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3912,109536,199201.83,194042.22,0,2023-04
+QUE,NHS Thames Valley ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,567,27216,38298.25,37380.07,0,2023-04
+QMM,NHS Cambridgeshire and Peterborough ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,1195,34655,89407.08,90469.02,0,2023-02
+QJK,NHS Devon ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1973,110488,84370.11,84937.6,0,2023-02
+QYY,NHS Surrey Heartlands ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,4861,247911,289230.0,282692.78,0,2023-07
+QNQ,NHS North East and North Cumbria ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3393,122148,9137.17,9208.71,0,2023-10
+QSL,NHS Somerset ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3021,93651,235189.27,237076.37,0,2023-04
+QVV,NHS Kent and Medway ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,2310,78540,183752.51,178931.97,0,2023-07
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4941,138348,20257.38,20461.78,0,2023-04
+QHL,NHS Birmingham and Solihull ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,612,33048,36818.0,37476.48,0,2023-04
+QJM,NHS Lincolnshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1258,66674,87938.12,90641.96,0,2023-06
+QGH,NHS Coventry and Warwickshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2103,111459,29816.37,29531.0,0,2023-09
+QOP,NHS South Yorkshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2984,158152,189281.25,188277.51,0,2023-01
+QOP,NHS South Yorkshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,479,15328,28479.51,28435.01,0,2023-05
+QE1,NHS Cheshire and Merseyside ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3015,132660,142902.05,143314.75,0,2023-08
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4321,159877,162985.17,158570.32,0,2023-01
+QF7,NHS Humber and North Yorkshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3542,173558,31301.91,30908.02,0,2023-07
+QSL,NHS Somerset ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2688,126336,31406.08,32126.63,0,2023-02
+QUE,NHS Thames Valley ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4396,162652,160813.63,159802.78,0,2023-10
+QNQ,NHS North East and North Cumbria ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1811,74251,64453.24,65520.6,0,2023-09
+QOC,NHS Hampshire and Isle of Wight ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3457,176307,26492.84,26609.77,0,2023-07
+QM7,NHS Hertfordshire and West Essex ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,3935,118050,28351.83,29075.17,0,2023-03
+QKK,NHS South East London ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1115,50175,5604.58,5455.12,0,2023-06
+QOC,NHS Hampshire and Isle of Wight ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2946,162030,159262.31,156906.04,0,2023-07
+QF7,NHS Humber and North Yorkshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2609,101751,21867.1,21857.38,0,2023-10
+QGH,NHS Coventry and Warwickshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,936,36504,62812.9,63316.03,0,2023-04
+QSH,NHS Norfolk and Waveney ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3565,196075,162713.59,160143.93,0,2023-04
+QOP,NHS South Yorkshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,287,9471,6394.26,6295.15,0,2023-05
+QOC,NHS Hampshire and Isle of Wight ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1536,84480,17901.76,17734.34,0,2023-01
+QE1,NHS Cheshire and Merseyside ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,801,40851,33778.15,34030.94,0,2023-01
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,3081,113997,180900.44,177944.75,0,2023-03
+QYG,NHS Lancashire and South Cumbria ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,1339,69628,66925.36,66234.0,0,2023-03
+QSH,NHS Norfolk and Waveney ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4028,189316,140727.34,142669.06,0,2023-07
+QH8,NHS Mid and South Essex ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3571,110701,82043.1,81173.8,0,2023-06
+QJK,NHS Devon ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,422,14770,13449.29,13369.61,0,2023-05
+QHG,NHS Greater Manchester ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1780,92560,19406.9,19695.81,0,2023-05
+QUE,NHS Thames Valley ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4124,210324,139150.12,142316.5,0,2023-01
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2951,88530,95282.42,93918.49,0,2023-09
+QKK,NHS South East London ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,687,37785,17179.8,17253.0,0,2023-08
+QMF,NHS North West London ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,993,39720,1735.63,1754.07,0,2023-05
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,3627,199485,30921.75,31041.55,0,2023-02
+QMF,NHS North West London ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3292,181060,81151.94,81940.97,0,2023-02
+QOC,NHS Hampshire and Isle of Wight ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4231,203088,38993.86,38970.59,0,2023-02
+QVV,NHS Kent and Medway ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1985,61535,22999.29,23424.77,0,2023-03
+QGH,NHS Coventry and Warwickshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4097,172074,251235.04,247377.77,0,2023-03
+QSL,NHS Somerset ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2697,148335,207193.79,209504.98,0,2023-10
+QSL,NHS Somerset ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3672,176256,88006.42,89212.54,0,2023-08
+QF7,NHS Humber and North Yorkshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,657,24309,23630.26,24304.55,0,2023-09
+QYY,NHS Surrey Heartlands ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,789,37083,37270.23,37530.35,0,2023-02
+QWO,NHS West Yorkshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1592,60496,77122.76,77116.43,0,2023-10
+QF7,NHS Humber and North Yorkshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2863,143150,19748.54,19576.9,0,2023-02
+QWO,NHS West Yorkshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,3649,160556,149646.66,152774.76,0,2023-08
+QYY,NHS Surrey Heartlands ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3398,176696,92748.09,92206.55,0,2023-07
+QOC,NHS Hampshire and Isle of Wight ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,824,37080,44165.77,44745.27,0,2023-06
+QGH,NHS Coventry and Warwickshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,4823,236327,54487.38,54982.82,0,2023-02
+QMF,NHS North West London ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,744,27528,33586.56,33299.86,0,2023-10
+QOC,NHS Hampshire and Isle of Wight ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,815,39120,43762.87,43740.59,0,2023-09
+QOP,NHS South Yorkshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1526,51884,42486.97,41819.14,0,2023-05
+QT1,NHS Nottingham and Nottinghamshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1319,39570,31846.04,31304.87,0,2023-03
+QH8,NHS Mid and South Essex ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,359,17591,9850.6,9695.68,0,2023-09
+QHL,NHS Birmingham and Solihull ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1313,43329,19324.66,19103.62,0,2023-07
+QK1,NHS Herefordshire and Worcestershire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3415,133185,181981.14,184892.87,0,2023-01
+QSL,NHS Somerset ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3727,130445,157572.25,159394.44,0,2023-05
+QWE,NHS Dorset ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,4722,198324,172371.5,174658.42,0,2023-06
+QXU,NHS South West London ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3479,114807,231531.63,227420.87,0,2023-09
+QHL,NHS Birmingham and Solihull ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3986,219230,121713.78,118622.75,0,2023-01
+QUA,NHS Black Country ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,1363,49068,49108.14,49068.83,0,2023-02
+QKK,NHS South East London ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3745,209720,101997.88,104979.27,0,2023-04
+QF7,NHS Humber and North Yorkshire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,3113,108955,93942.86,96361.9,0,2023-09
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,861,46494,48766.64,49253.39,0,2023-06
+QGH,NHS Coventry and Warwickshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2400,129600,92642.6,90837.96,0,2023-01
+QWE,NHS Dorset ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,93,5208,589.24,598.0,0,2023-10
+QGH,NHS Coventry and Warwickshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,4373,179293,38786.81,39286.29,0,2023-10
+QMM,NHS Cambridgeshire and Peterborough ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2003,82123,103212.92,102457.94,0,2023-01
+QE1,NHS Cheshire and Merseyside ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4938,222210,6984.75,6978.31,0,2023-08
+QNX,NHS Northamptonshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,3566,99848,172797.91,175530.24,0,2023-05
+QRV,NHS North Central London ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4338,169182,23929.23,23891.87,0,2023-02
+QH8,NHS Mid and South Essex ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,216,8640,14680.51,15093.9,0,2023-09
+QXU,NHS South West London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,183,7137,11440.27,11547.8,0,2023-05
+QNQ,NHS North East and North Cumbria ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1142,33118,31947.5,32260.01,0,2023-06
+QMJ,NHS Derby and Derbyshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1543,81779,16997.2,16779.69,0,2023-08
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,1701,49329,110182.41,107689.67,0,2023-05
+QUE,NHS Thames Valley ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3312,178848,141900.91,144032.76,0,2023-09
+QT1,NHS Nottingham and Nottinghamshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,441,24255,22834.39,23149.38,0,2023-06
+QYY,NHS Surrey Heartlands ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,3652,204512,276761.74,279460.72,0,2023-07
+QMJ,NHS Derby and Derbyshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3059,162127,129523.04,127224.24,0,2023-08
+QKK,NHS South East London ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4985,269190,71479.03,72374.59,0,2023-07
+QNQ,NHS North East and North Cumbria ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2471,91427,89438.53,88285.54,0,2023-06
+QK1,NHS Herefordshire and Worcestershire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3712,107648,221269.06,215936.21,0,2023-06
+QKK,NHS South East London ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,664,32536,33610.81,33888.74,0,2023-01
+QK1,NHS Herefordshire and Worcestershire ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3639,105531,36478.91,37066.05,0,2023-03
+QYY,NHS Surrey Heartlands ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,4696,136184,229951.75,227507.47,0,2023-07
+QYY,NHS Surrey Heartlands ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,679,31234,7477.97,7538.15,0,2023-08
+QUE,NHS Thames Valley ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,979,27412,57640.62,57643.93,0,2023-04
+QXU,NHS South West London ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2194,114088,45700.55,45848.35,0,2023-02
+QJG,NHS Suffolk and North East Essex ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1054,33728,71718.86,71925.82,0,2023-04
+QSL,NHS Somerset ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2896,144800,15354.63,15315.88,0,2023-06
+QMM,NHS Cambridgeshire and Peterborough ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,3011,132484,55827.97,54248.9,0,2023-03
+QHL,NHS Birmingham and Solihull ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,265,10335,11664.6,11757.07,0,2023-08
+QHL,NHS Birmingham and Solihull ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,588,21756,19009.07,18764.83,0,2023-02
+QWE,NHS Dorset ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3404,183816,153178.9,156701.61,0,2023-07
+QUE,NHS Thames Valley ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3866,189434,156623.34,160195.69,0,2023-08
+QMJ,NHS Derby and Derbyshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4169,229295,18449.45,18875.09,0,2023-07
+QGH,NHS Coventry and Warwickshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,1376,52288,101209.89,102904.92,0,2023-03
+QJG,NHS Suffolk and North East Essex ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1658,79584,125140.96,126857.72,0,2023-05
+QMM,NHS Cambridgeshire and Peterborough ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,815,35860,42052.01,41821.64,0,2023-09
+QGH,NHS Coventry and Warwickshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2815,152010,202362.01,208090.39,0,2023-10
+QOP,NHS South Yorkshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4774,171864,252832.01,248846.11,0,2023-01
+QRV,NHS North Central London ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4129,231224,204702.46,207318.76,0,2023-01
+QMM,NHS Cambridgeshire and Peterborough ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3376,124912,124066.0,122677.68,0,2023-04
+QK1,NHS Herefordshire and Worcestershire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4016,168672,66289.71,65868.18,0,2023-07
+QUE,NHS Thames Valley ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,3316,106112,202050.01,201868.57,0,2023-06
+QNQ,NHS North East and North Cumbria ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,3871,120001,81857.1,83114.19,0,2023-04
+QNQ,NHS North East and North Cumbria ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3196,175780,155084.35,157462.63,0,2023-05
+QK1,NHS Herefordshire and Worcestershire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2611,88774,159446.05,159462.64,0,2023-10
+QH8,NHS Mid and South Essex ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2577,110811,5164.11,5029.75,0,2023-08
+QH8,NHS Mid and South Essex ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1812,83352,49890.22,51272.93,0,2023-04
+QJK,NHS Devon ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2390,107550,1758.17,1800.57,0,2023-08
+QHL,NHS Birmingham and Solihull ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3353,130767,12120.5,12455.95,0,2023-06
+QT1,NHS Nottingham and Nottinghamshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2414,72420,74537.13,74759.82,0,2023-09
+QSH,NHS Norfolk and Waveney ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1023,32736,79295.32,79803.33,0,2023-10
+QOC,NHS Hampshire and Isle of Wight ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,1231,41854,59028.15,59379.49,0,2023-06
+QWO,NHS West Yorkshire ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,1172,58600,31254.75,31304.06,0,2023-01
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4273,136736,113161.53,112399.01,0,2023-10
+QK1,NHS Herefordshire and Worcestershire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,2501,115046,68796.5,67467.57,0,2023-10
+QJK,NHS Devon ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3940,212760,5574.39,5631.41,0,2023-05
+QUA,NHS Black Country ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,2570,136210,188938.64,184812.53,0,2023-10
+QOP,NHS South Yorkshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2225,106800,141715.12,139405.21,0,2023-08
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3985,131505,169535.29,167314.86,0,2023-10
+QXU,NHS South West London ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,308,14168,22818.47,23365.37,0,2023-04
+QOP,NHS South Yorkshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3480,111360,113126.17,115172.38,0,2023-06
+QH8,NHS Mid and South Essex ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,560,28000,6124.89,6234.36,0,2023-08
+QUE,NHS Thames Valley ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3136,119168,239445.93,240026.84,0,2023-09
+QOC,NHS Hampshire and Isle of Wight ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2215,104105,88268.39,85910.97,0,2023-06
+QSH,NHS Norfolk and Waveney ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,1892,70004,118203.79,116768.23,0,2023-05
+QJK,NHS Devon ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2907,130815,221009.65,217160.63,0,2023-08
+QSH,NHS Norfolk and Waveney ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,4747,232603,211402.46,206499.01,0,2023-02
+QMF,NHS North West London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2429,70441,56785.71,56065.36,0,2023-03
+QVV,NHS Kent and Medway ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3974,135116,64707.99,64558.56,0,2023-05
+QSH,NHS Norfolk and Waveney ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4857,169995,95541.18,94577.43,0,2023-02
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,870,35670,23008.54,23046.7,0,2023-01
+QHL,NHS Birmingham and Solihull ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,1343,55063,71796.56,70193.42,0,2023-09
+QWE,NHS Dorset ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2403,91314,53584.14,55039.96,0,2023-04
+QYG,NHS Lancashire and South Cumbria ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4433,226083,263291.35,256569.2,0,2023-04
+QMJ,NHS Derby and Derbyshire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,347,18738,11038.43,11041.49,0,2023-03
+QJG,NHS Suffolk and North East Essex ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,2494,114724,123460.61,120366.32,0,2023-01
+QOC,NHS Hampshire and Isle of Wight ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,4500,198000,182720.99,178036.21,0,2023-08
+QH8,NHS Mid and South Essex ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1629,86337,14524.48,14824.68,0,2023-05
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,165,8415,4405.96,4460.82,0,2023-03
+QT1,NHS Nottingham and Nottinghamshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,3371,182034,114343.09,115535.93,0,2023-10
+QMF,NHS North West London ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1201,51643,30701.63,31172.88,0,2023-03
+QM7,NHS Hertfordshire and West Essex ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,3709,192868,78681.8,79494.43,0,2023-04
+QHG,NHS Greater Manchester ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,1985,57565,105890.06,106110.38,0,2023-06
+QK1,NHS Herefordshire and Worcestershire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,2597,129850,25238.3,24623.5,0,2023-09
+QJG,NHS Suffolk and North East Essex ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1859,65065,142200.19,142386.59,0,2023-10
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3456,172800,151742.08,152008.14,0,2023-06
+QJM,NHS Lincolnshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,720,31680,26087.61,25772.52,0,2023-10
+QE1,NHS Cheshire and Merseyside ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,555,29970,24348.74,24340.73,0,2023-02
+QGH,NHS Coventry and Warwickshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4312,181104,39763.73,40479.24,0,2023-06
+QJK,NHS Devon ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3699,196047,16441.78,16813.07,0,2023-09
+QRV,NHS North Central London ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,522,23490,19693.07,19336.98,0,2023-10
+QOP,NHS South Yorkshire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,74,3774,1262.56,1295.76,0,2023-05
+QKK,NHS South East London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,4483,130007,326540.0,335208.1,0,2023-02
+QWE,NHS Dorset ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3399,112167,212513.72,209177.41,0,2023-05
+QRV,NHS North Central London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,3724,204820,271249.29,273257.79,0,2023-07
+QYG,NHS Lancashire and South Cumbria ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2898,89838,41708.43,41615.4,0,2023-03
+QHL,NHS Birmingham and Solihull ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,236,8732,8869.27,8754.19,0,2023-01
+QKK,NHS South East London ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,1931,67585,69786.95,71261.55,0,2023-07
+QT1,NHS Nottingham and Nottinghamshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3484,163748,218514.06,213595.93,0,2023-01
+QOP,NHS South Yorkshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,601,18631,28489.39,28581.24,0,2023-04
+QF7,NHS Humber and North Yorkshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,3345,140490,61897.17,62965.3,0,2023-01
+QF7,NHS Humber and North Yorkshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2419,84665,160109.13,157915.52,0,2023-09
+QUE,NHS Thames Valley ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2676,93660,63401.82,64788.58,0,2023-10
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,2304,66816,103281.36,102716.42,0,2023-05
+QMJ,NHS Derby and Derbyshire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4110,119190,328170.94,319700.42,0,2023-09
+QXU,NHS South West London ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3460,141860,41289.46,41597.8,0,2023-06
+QWE,NHS Dorset ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2513,138215,144935.9,142324.73,0,2023-04
+QF7,NHS Humber and North Yorkshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3462,155790,145965.45,146949.25,0,2023-07
+QM7,NHS Hertfordshire and West Essex ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,697,29274,46091.52,47246.81,0,2023-06
+QT1,NHS Nottingham and Nottinghamshire ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3139,153811,147843.39,152043.93,0,2023-05
+QE1,NHS Cheshire and Merseyside ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,4628,157352,181671.89,177731.85,0,2023-10
+QOC,NHS Hampshire and Isle of Wight ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,1785,60690,134236.79,137391.44,0,2023-01
+QWE,NHS Dorset ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1725,69000,126696.75,126302.09,0,2023-10
+QJG,NHS Suffolk and North East Essex ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4421,212208,125524.34,127346.19,0,2023-08
+QH8,NHS Mid and South Essex ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,857,45421,67157.63,67280.79,0,2023-08
+QUE,NHS Thames Valley ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2613,107133,10019.92,9805.71,0,2023-06
+QGH,NHS Coventry and Warwickshire ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,4582,210772,211432.67,212483.47,0,2023-05
+QGH,NHS Coventry and Warwickshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1934,77360,86894.82,88241.04,0,2023-06
+QOC,NHS Hampshire and Isle of Wight ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,4068,170856,56063.3,55088.32,0,2023-08
+QK1,NHS Herefordshire and Worcestershire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4050,133650,297860.21,297109.06,0,2023-09
+QF7,NHS Humber and North Yorkshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,658,35532,35754.93,35196.7,0,2023-01
+QRV,NHS North Central London ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,606,30300,7248.92,7373.36,0,2023-04
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,4008,196392,151994.11,156630.9,0,2023-01
+QRV,NHS North Central London ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,4386,223686,99490.01,96719.13,0,2023-01
+QOP,NHS South Yorkshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,1518,47058,111663.43,111500.29,0,2023-07
+QNX,NHS Northamptonshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,4362,157032,280585.25,284557.82,0,2023-10
+QMF,NHS North West London ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3376,141792,157235.41,152742.64,0,2023-06
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,309,9270,9962.89,10036.86,0,2023-02
+QWE,NHS Dorset ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,1453,43590,57945.52,58176.21,0,2023-01
+QOC,NHS Hampshire and Isle of Wight ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4376,126904,82718.45,80773.71,0,2023-02
+QWE,NHS Dorset ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,659,32291,49970.97,48801.74,0,2023-01
+QWO,NHS West Yorkshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,178,6052,8493.37,8366.74,0,2023-06
+QMF,NHS North West London ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1380,63480,27188.12,26652.95,0,2023-05
+QXU,NHS South West London ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3194,166088,192398.85,189102.81,0,2023-06
+QYG,NHS Lancashire and South Cumbria ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,489,15159,17474.44,17126.42,0,2023-06
+QOC,NHS Hampshire and Isle of Wight ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4929,197160,378099.78,382080.06,0,2023-10
+QSH,NHS Norfolk and Waveney ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1918,74802,84308.94,84943.84,0,2023-08
+QMJ,NHS Derby and Derbyshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,752,39104,37910.67,37244.61,0,2023-07
+QE1,NHS Cheshire and Merseyside ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1313,52520,75393.32,74792.43,0,2023-05
+QXU,NHS South West London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,922,27660,469.46,474.92,0,2023-06
+QYY,NHS Surrey Heartlands ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,1135,34050,17054.89,17107.4,0,2023-02
+QH8,NHS Mid and South Essex ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,265,7950,7336.49,7520.1,0,2023-02
+QUE,NHS Thames Valley ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,2440,100040,73957.87,75847.85,0,2023-01
+QNX,NHS Northamptonshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1439,70511,42967.27,43918.98,0,2023-09
+QMM,NHS Cambridgeshire and Peterborough ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,1245,37350,16532.28,16757.54,0,2023-08
+QMM,NHS Cambridgeshire and Peterborough ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3008,108288,230246.19,227234.43,0,2023-02
+QJK,NHS Devon ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1651,69342,14109.02,14276.35,0,2023-10
+QMF,NHS North West London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,3162,167586,217362.85,218145.26,0,2023-10
+QKK,NHS South East London ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2511,95418,122693.73,121272.71,0,2023-03
+QWE,NHS Dorset ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,3312,125856,78362.82,77456.77,0,2023-03
+QJK,NHS Devon ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2719,108760,62215.7,61166.57,0,2023-04
+QYY,NHS Surrey Heartlands ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1686,77556,131928.34,134511.55,0,2023-10
+QOP,NHS South Yorkshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3641,192973,86101.79,85116.98,0,2023-04
+QRV,NHS North Central London ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2530,88550,50266.63,51331.84,0,2023-03
+QKK,NHS South East London ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,3728,175216,142269.29,143121.1,0,2023-02
+QH8,NHS Mid and South Essex ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,351,18603,27523.57,27194.57,0,2023-09
+QYG,NHS Lancashire and South Cumbria ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2958,97614,149021.35,153210.46,0,2023-04
+QMF,NHS North West London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,917,25676,7194.39,7316.43,0,2023-07
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3254,136668,202199.3,201130.21,0,2023-06
+QH8,NHS Mid and South Essex ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,251,10793,2111.13,2121.83,0,2023-06
+QYG,NHS Lancashire and South Cumbria ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2903,107411,81226.7,79864.51,0,2023-03
+QWE,NHS Dorset ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,849,35658,48921.45,49061.43,0,2023-08
+QE1,NHS Cheshire and Merseyside ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,992,27776,68004.33,67405.89,0,2023-01
+QK1,NHS Herefordshire and Worcestershire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1479,66555,19139.95,19071.47,0,2023-09
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1561,51513,79713.21,80039.12,0,2023-07
+QOP,NHS South Yorkshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3732,171672,124640.68,128460.19,0,2023-04
+QJM,NHS Lincolnshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,562,25852,4728.48,4625.25,0,2023-05
+QMJ,NHS Derby and Derbyshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1664,69888,15474.0,15317.12,0,2023-06
+QJK,NHS Devon ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,4940,197600,243043.27,241781.1,0,2023-06
+QVV,NHS Kent and Medway ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1463,79002,80307.42,78884.59,0,2023-08
+QYG,NHS Lancashire and South Cumbria ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,1015,35525,24394.45,24867.36,0,2023-06
+QGH,NHS Coventry and Warwickshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3476,163372,38368.23,38637.82,0,2023-07
+QMJ,NHS Derby and Derbyshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1469,66105,19482.41,19732.42,0,2023-09
+QMJ,NHS Derby and Derbyshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,489,26895,13662.75,14076.96,0,2023-08
+QHL,NHS Birmingham and Solihull ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,4650,204600,241777.89,243103.27,0,2023-07
+QJK,NHS Devon ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4053,133749,26411.93,27176.92,0,2023-08
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2301,80535,97097.17,99069.39,0,2023-01
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4553,200332,40675.87,41639.73,0,2023-08
+QYY,NHS Surrey Heartlands ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3665,164925,64073.86,64362.9,0,2023-01
+QNX,NHS Northamptonshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3734,134424,106353.58,104370.16,0,2023-01
+QSL,NHS Somerset ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1769,93757,105618.52,104433.41,0,2023-04
+QKK,NHS South East London ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,1190,63070,19417.07,19764.6,0,2023-10
+QF7,NHS Humber and North Yorkshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4410,158760,206555.83,210749.18,0,2023-06
+QJG,NHS Suffolk and North East Essex ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2240,123200,94507.81,92291.94,0,2023-10
+QNQ,NHS North East and North Cumbria ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,535,19260,36285.83,37116.75,0,2023-07
+QHL,NHS Birmingham and Solihull ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2688,145152,54537.93,53436.43,0,2023-03
+QMF,NHS North West London ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4780,229440,102576.35,103106.99,0,2023-03
+QSL,NHS Somerset ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3350,147400,203379.34,201030.85,0,2023-02
+QYY,NHS Surrey Heartlands ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2731,125626,826.11,812.74,0,2023-08
+QYG,NHS Lancashire and South Cumbria ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,568,30104,23899.11,24310.69,0,2023-06
+QKK,NHS South East London ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2249,85462,147623.0,149074.19,0,2023-08
+QHL,NHS Birmingham and Solihull ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2865,160440,152290.55,156531.85,0,2023-08
+QNQ,NHS North East and North Cumbria ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1067,58685,13539.9,13575.32,0,2023-01
+QKK,NHS South East London ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2522,83226,180442.46,176455.33,0,2023-03
+QYG,NHS Lancashire and South Cumbria ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,725,28275,38910.4,38565.83,0,2023-05
+QF7,NHS Humber and North Yorkshire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,1968,80688,104529.51,103267.39,0,2023-05
+QHG,NHS Greater Manchester ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,688,22016,32742.22,32704.07,0,2023-08
+QSL,NHS Somerset ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,2864,154656,28485.14,27882.31,0,2023-01
+QHL,NHS Birmingham and Solihull ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1925,77000,14188.05,13932.29,0,2023-02
+QNQ,NHS North East and North Cumbria ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2501,80032,78171.88,76729.21,0,2023-06
+QHL,NHS Birmingham and Solihull ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4395,202170,3446.23,3415.49,0,2023-02
+QSL,NHS Somerset ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1290,52890,63408.61,63628.57,0,2023-04
+QJM,NHS Lincolnshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1196,62192,12052.62,11888.55,0,2023-02
+QVV,NHS Kent and Medway ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,1195,41825,25901.86,26564.51,0,2023-06
+QJG,NHS Suffolk and North East Essex ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,1733,76252,82639.27,84212.46,0,2023-05
+QMF,NHS North West London ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2010,86430,61207.96,62173.84,0,2023-01
+QE1,NHS Cheshire and Merseyside ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3008,114304,32714.69,32021.46,0,2023-01
+QRV,NHS North Central London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1465,76180,56896.92,55280.41,0,2023-09
+QE1,NHS Cheshire and Merseyside ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,603,16884,12341.87,12692.31,0,2023-10
+QF7,NHS Humber and North Yorkshire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,2396,115008,138855.88,136665.6,0,2023-09
+QKK,NHS South East London ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4445,200025,216309.76,219237.0,0,2023-02
+QMM,NHS Cambridgeshire and Peterborough ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1714,90842,21227.11,21450.08,0,2023-09
+QE1,NHS Cheshire and Merseyside ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2004,58116,40348.85,39346.4,0,2023-07
+QUA,NHS Black Country ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,500,18500,26912.7,26659.88,0,2023-10
+QMJ,NHS Derby and Derbyshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1174,58700,1181.87,1182.12,0,2023-01
+QVV,NHS Kent and Medway ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2173,71709,65753.13,64782.27,0,2023-09
+QSH,NHS Norfolk and Waveney ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2794,148082,96259.64,96122.07,0,2023-01
+QM7,NHS Hertfordshire and West Essex ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4114,172788,163820.36,168309.8,0,2023-02
+QK1,NHS Herefordshire and Worcestershire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2139,111228,17879.92,17800.98,0,2023-03
+QUA,NHS Black Country ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,71,2059,4735.61,4878.36,0,2023-09
+QWO,NHS West Yorkshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3187,101984,47157.03,45889.54,0,2023-06
+QWO,NHS West Yorkshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,1889,71782,38599.19,37659.54,0,2023-07
+QUE,NHS Thames Valley ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,4732,184548,46091.52,45617.12,0,2023-02
+QF7,NHS Humber and North Yorkshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4275,123975,317874.85,326314.79,0,2023-04
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2731,81930,117390.45,120961.46,0,2023-05
+QT1,NHS Nottingham and Nottinghamshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2539,129489,126308.21,126582.18,0,2023-10
+QJK,NHS Devon ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2058,65856,1247.77,1254.54,0,2023-09
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,128,4864,28.01,27.75,0,2023-06
+QMM,NHS Cambridgeshire and Peterborough ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4390,153650,151780.88,147694.02,0,2023-04
+QGH,NHS Coventry and Warwickshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,409,14315,29398.26,29363.45,0,2023-02
+QYY,NHS Surrey Heartlands ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4807,149017,196207.21,194605.04,0,2023-02
+QMF,NHS North West London ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4701,136329,168417.82,163853.98,0,2023-10
+QNX,NHS Northamptonshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2630,139390,84486.51,82836.9,0,2023-05
+QUE,NHS Thames Valley ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2277,79695,13569.32,13815.76,0,2023-08
+QNQ,NHS North East and North Cumbria ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,1396,58632,51831.2,52123.57,0,2023-02
+QVV,NHS Kent and Medway ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2575,108150,53531.6,54780.89,0,2023-08
+QK1,NHS Herefordshire and Worcestershire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,380,12920,25155.72,25418.35,0,2023-10
+QYG,NHS Lancashire and South Cumbria ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,3296,145024,13061.19,13220.76,0,2023-06
+QMJ,NHS Derby and Derbyshire ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3754,168930,221384.14,224757.49,0,2023-07
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1044,29232,5337.05,5248.57,0,2023-03
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,3331,129909,187790.0,182985.8,0,2023-04
+QYG,NHS Lancashire and South Cumbria ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2170,117180,13612.8,13218.5,0,2023-10
+QT1,NHS Nottingham and Nottinghamshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,803,44968,55450.21,54441.24,0,2023-03
+QUA,NHS Black Country ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,464,15312,34169.7,34307.29,0,2023-08
+QMF,NHS North West London ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3185,156065,107942.3,108896.6,0,2023-01
+QMJ,NHS Derby and Derbyshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3703,207368,44649.44,44345.83,0,2023-05
+QNX,NHS Northamptonshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3425,191800,147063.93,151042.58,0,2023-08
+QSH,NHS Norfolk and Waveney ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,3484,118456,182440.88,179244.61,0,2023-03
+QNX,NHS Northamptonshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3183,168699,181522.41,181743.94,0,2023-01
+QJK,NHS Devon ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,4165,158270,127172.41,129663.38,0,2023-10
+QUE,NHS Thames Valley ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,290,16240,18566.19,18813.48,0,2023-04
+QWE,NHS Dorset ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,4834,169190,367633.02,376670.07,0,2023-06
+QNX,NHS Northamptonshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,508,26416,39811.84,40493.56,0,2023-09
+QXU,NHS South West London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1492,52220,72084.41,70783.92,0,2023-03
+QVV,NHS Kent and Medway ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2930,134780,132737.94,132237.22,0,2023-01
+QT1,NHS Nottingham and Nottinghamshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2581,85173,98904.03,101396.83,0,2023-09
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,213,9372,8073.71,8156.05,0,2023-04
+QT1,NHS Nottingham and Nottinghamshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,1503,79659,100465.35,101540.12,0,2023-06
+QOP,NHS South Yorkshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,1210,62920,10861.8,10844.69,0,2023-10
+QYY,NHS Surrey Heartlands ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3290,151340,26567.63,26887.43,0,2023-06
+QHL,NHS Birmingham and Solihull ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4041,193968,104125.75,102847.26,0,2023-07
+QVV,NHS Kent and Medway ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1486,59440,36991.85,36578.15,0,2023-10
+QHL,NHS Birmingham and Solihull ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4742,189680,328059.6,322813.93,0,2023-01
+QWO,NHS West Yorkshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2656,140768,202146.9,205589.76,0,2023-10
+QNQ,NHS North East and North Cumbria ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2762,140862,17286.5,17446.86,0,2023-03
+QUE,NHS Thames Valley ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2800,117600,2780.14,2829.43,0,2023-02
+QE1,NHS Cheshire and Merseyside ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,935,47685,187.92,189.21,0,2023-05
+QRV,NHS North Central London ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4089,228984,124481.3,124138.5,0,2023-07
+QNQ,NHS North East and North Cumbria ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1897,62601,69822.8,68591.47,0,2023-10
+QWO,NHS West Yorkshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2660,95760,197352.42,202526.56,0,2023-01
+QK1,NHS Herefordshire and Worcestershire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,664,29880,51469.19,50034.09,0,2023-03
+QOC,NHS Hampshire and Isle of Wight ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4004,200200,10589.58,10315.73,0,2023-10
+QK1,NHS Herefordshire and Worcestershire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1336,38744,10749.19,10942.51,0,2023-07
+QT1,NHS Nottingham and Nottinghamshire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4474,161064,233717.03,236593.05,0,2023-09
+QNQ,NHS North East and North Cumbria ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,4733,212985,311467.18,318078.31,0,2023-07
+QYY,NHS Surrey Heartlands ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,767,28379,50947.38,50567.85,0,2023-07
+QWE,NHS Dorset ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,260,8840,3530.22,3574.87,0,2023-02
+QYG,NHS Lancashire and South Cumbria ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2576,136528,82011.59,82065.28,0,2023-02
+QM7,NHS Hertfordshire and West Essex ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3224,106392,95214.26,95896.4,0,2023-09
+QMJ,NHS Derby and Derbyshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2206,92652,80841.41,82191.44,0,2023-01
+QSH,NHS Norfolk and Waveney ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1288,66976,70065.97,71803.46,0,2023-01
+QVV,NHS Kent and Medway ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,4881,170835,220813.03,216388.36,0,2023-07
+QRV,NHS North Central London ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,4741,265496,88653.67,89736.69,0,2023-08
+QMF,NHS North West London ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,4729,264824,196590.45,195750.85,0,2023-09
+QGH,NHS Coventry and Warwickshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1466,48378,116129.81,114019.58,0,2023-08
+QHL,NHS Birmingham and Solihull ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,691,33859,24826.83,24107.55,0,2023-07
+QGH,NHS Coventry and Warwickshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2669,136119,190145.72,195217.33,0,2023-05
+QXU,NHS South West London ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,4572,173736,313754.61,313384.41,0,2023-07
+QHG,NHS Greater Manchester ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4330,229490,144851.2,145598.62,0,2023-10
+QGH,NHS Coventry and Warwickshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4823,250796,363357.26,372287.61,0,2023-10
+QNQ,NHS North East and North Cumbria ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2393,131615,101691.16,102652.8,0,2023-02
+QRV,NHS North Central London ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,4027,185242,190891.86,196340.72,0,2023-07
+QSH,NHS Norfolk and Waveney ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,3340,96860,108366.84,105957.63,0,2023-03
+QNX,NHS Northamptonshire ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,2250,126000,66527.0,67180.53,0,2023-08
+QMM,NHS Cambridgeshire and Peterborough ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,4077,224235,221713.98,227190.86,0,2023-05
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,3679,191308,239756.88,243120.4,0,2023-05
+QRV,NHS North Central London ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1589,66738,27522.05,26997.27,0,2023-02
+QJK,NHS Devon ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,510,22440,31461.52,32303.44,0,2023-06
+QH8,NHS Mid and South Essex ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4344,243264,193940.04,197812.37,0,2023-03
+QT1,NHS Nottingham and Nottinghamshire ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,320,13440,1313.6,1324.7,0,2023-04
+QT1,NHS Nottingham and Nottinghamshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3852,169488,125664.99,122554.03,0,2023-06
+QOP,NHS South Yorkshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,4054,190538,148908.71,144904.81,0,2023-06
+QWE,NHS Dorset ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2915,113685,39283.53,38375.21,0,2023-09
+QYG,NHS Lancashire and South Cumbria ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3216,93264,42364.91,42182.03,0,2023-01
+QJM,NHS Lincolnshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1743,62748,90990.52,90918.07,0,2023-04
+QHG,NHS Greater Manchester ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1468,68996,92523.49,94082.8,0,2023-03
+QMM,NHS Cambridgeshire and Peterborough ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3134,172370,86328.5,87632.48,0,2023-07
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3303,151938,27350.34,27331.46,0,2023-09
+QYY,NHS Surrey Heartlands ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2365,87505,129423.64,129565.6,0,2023-10
+QOC,NHS Hampshire and Isle of Wight ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2318,83448,125053.78,121750.53,0,2023-06
+QMM,NHS Cambridgeshire and Peterborough ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,4287,222924,80539.34,82739.68,0,2023-03
+QMF,NHS North West London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,258,12384,10152.68,10278.74,0,2023-03
+QRV,NHS North Central London ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,339,15594,19295.78,19212.73,0,2023-07
+QT1,NHS Nottingham and Nottinghamshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,4429,212592,284985.73,278199.99,0,2023-04
+QVV,NHS Kent and Medway ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,1442,77868,76177.1,75911.8,0,2023-05
+QJG,NHS Suffolk and North East Essex ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1098,55998,23223.22,22801.38,0,2023-08
+QMJ,NHS Derby and Derbyshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1870,72930,34302.91,33555.1,0,2023-02
+QRV,NHS North Central London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2184,100464,52616.69,51530.79,0,2023-06
+QWE,NHS Dorset ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,4803,225741,28459.83,27810.03,0,2023-10
+QH8,NHS Mid and South Essex ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4390,162430,148574.88,145340.91,0,2023-07
+QGH,NHS Coventry and Warwickshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2857,117137,230954.57,225636.17,0,2023-04
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,1527,79404,9911.74,10012.29,0,2023-06
+QMJ,NHS Derby and Derbyshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,88,3696,1962.31,1932.03,0,2023-01
+QK1,NHS Herefordshire and Worcestershire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4060,215180,241970.76,248103.26,0,2023-03
+QKK,NHS South East London ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,3564,153252,106473.51,109510.96,0,2023-07
+QT1,NHS Nottingham and Nottinghamshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2689,139828,175960.43,179289.0,0,2023-01
+QHG,NHS Greater Manchester ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2870,106190,29643.93,29852.51,0,2023-04
+QMM,NHS Cambridgeshire and Peterborough ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,424,15688,32088.98,32174.06,0,2023-02
+QOC,NHS Hampshire and Isle of Wight ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,2857,159992,113864.39,112180.9,0,2023-03
+QK1,NHS Herefordshire and Worcestershire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,1921,67235,109329.77,111803.72,0,2023-01
+QOP,NHS South Yorkshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1434,44454,42526.88,42146.2,0,2023-09
+QWO,NHS West Yorkshire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4430,208210,18164.29,17640.7,0,2023-05
+QNQ,NHS North East and North Cumbria ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,998,40918,34727.1,35529.51,0,2023-01
+QM7,NHS Hertfordshire and West Essex ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1733,86650,92324.8,95125.46,0,2023-03
+QRV,NHS North Central London ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2261,106267,107249.5,109636.3,0,2023-09
+QNQ,NHS North East and North Cumbria ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,1014,37518,9117.92,9338.54,0,2023-10
+QT1,NHS Nottingham and Nottinghamshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2204,119016,90693.26,92346.22,0,2023-04
+QRV,NHS North Central London ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,372,16740,14530.85,14790.25,0,2023-03
+QWE,NHS Dorset ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,72,2016,3965.47,3870.97,0,2023-04
+QJK,NHS Devon ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4241,127230,239732.33,245607.9,0,2023-02
+QM7,NHS Hertfordshire and West Essex ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2475,89100,89849.03,92059.51,0,2023-08
+QMJ,NHS Derby and Derbyshire ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3000,159000,161799.3,162520.94,0,2023-05
+QUA,NHS Black Country ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,129,7095,1452.06,1439.35,0,2023-01
+QOC,NHS Hampshire and Isle of Wight ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2247,125832,130828.69,131836.27,0,2023-08
+QOC,NHS Hampshire and Isle of Wight ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,3333,133320,253089.98,256602.88,0,2023-02
+QXU,NHS South West London ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1416,43896,15339.34,15133.75,0,2023-07
+QK1,NHS Herefordshire and Worcestershire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4889,210227,317238.11,313878.48,0,2023-07
+QMJ,NHS Derby and Derbyshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2987,140389,7255.44,7176.02,0,2023-07
+QHL,NHS Birmingham and Solihull ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,975,54600,31262.09,32137.57,0,2023-08
+QM7,NHS Hertfordshire and West Essex ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,4349,226148,262308.29,258833.09,0,2023-01
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,4335,216750,237187.43,243091.01,0,2023-09
+QNX,NHS Northamptonshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3202,102464,215730.8,214978.24,0,2023-06
+QF7,NHS Humber and North Yorkshire ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,4191,230505,157526.24,157565.62,0,2023-03
+QK1,NHS Herefordshire and Worcestershire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2676,93660,70071.74,71017.02,0,2023-08
+QH8,NHS Mid and South Essex ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,3151,126040,200826.54,206033.03,0,2023-09
+QSL,NHS Somerset ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,771,42405,30443.7,30783.44,0,2023-08
+QJK,NHS Devon ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3354,137514,9967.09,9937.81,0,2023-02
+QYG,NHS Lancashire and South Cumbria ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2545,142520,101800.08,103622.69,0,2023-10
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,494,26676,8823.93,8848.11,0,2023-06
+QWE,NHS Dorset ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,984,30504,58799.02,59797.35,0,2023-08
+QOC,NHS Hampshire and Isle of Wight ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,4536,199584,132749.84,135961.34,0,2023-05
+QK1,NHS Herefordshire and Worcestershire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3402,105462,68193.77,69461.07,0,2023-03
+QUA,NHS Black Country ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,3794,204876,240345.75,237259.65,0,2023-04
+QNQ,NHS North East and North Cumbria ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4873,151063,300229.85,301124.11,0,2023-01
+QH8,NHS Mid and South Essex ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,85,3740,5024.5,5008.5,0,2023-08
+QKK,NHS South East London ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4214,219128,304560.28,310575.46,0,2023-08
+QMJ,NHS Derby and Derbyshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,3223,157927,158531.99,154973.53,0,2023-02
+QH8,NHS Mid and South Essex ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,2083,74988,65800.18,66426.48,0,2023-07
+QJG,NHS Suffolk and North East Essex ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1181,48421,58294.45,56973.45,0,2023-03
+QH8,NHS Mid and South Essex ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2621,131050,155062.02,154565.11,0,2023-09
+QJM,NHS Lincolnshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2430,119070,67980.05,67284.17,0,2023-04
+QMJ,NHS Derby and Derbyshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2690,134500,24850.88,25073.17,0,2023-09
+QWE,NHS Dorset ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3469,169981,211889.07,207635.99,0,2023-10
+QJG,NHS Suffolk and North East Essex ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4332,134292,8985.2,9180.57,0,2023-01
+QF7,NHS Humber and North Yorkshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1368,50616,73246.01,74833.55,0,2023-05
+QF7,NHS Humber and North Yorkshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,4483,130007,128558.66,128925.37,0,2023-04
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,1996,87824,127527.43,125281.22,0,2023-07
+QJG,NHS Suffolk and North East Essex ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3224,132184,253811.56,246766.53,0,2023-07
+QUE,NHS Thames Valley ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,156,7956,3171.19,3148.42,0,2023-01
+QSL,NHS Somerset ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,4870,219150,282585.64,287827.51,0,2023-06
+QT1,NHS Nottingham and Nottinghamshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,1503,73647,9345.58,9093.26,0,2023-08
+QH8,NHS Mid and South Essex ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,382,15662,8436.16,8557.21,0,2023-07
+QK1,NHS Herefordshire and Worcestershire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,96,3648,3680.7,3586.55,0,2023-05
+QWO,NHS West Yorkshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4939,143231,308100.93,305800.7,0,2023-06
+QMM,NHS Cambridgeshire and Peterborough ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4556,177684,27322.26,26985.99,0,2023-10
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,608,32224,24476.02,24600.11,0,2023-09
+QMF,NHS North West London ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1862,104272,31605.61,31927.66,0,2023-06
+QYY,NHS Surrey Heartlands ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,4395,188985,357222.52,350416.97,0,2023-04
+QHG,NHS Greater Manchester ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3700,129500,269593.01,267766.29,0,2023-06
+QNX,NHS Northamptonshire ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3174,168222,238325.56,239968.73,0,2023-06
+QJG,NHS Suffolk and North East Essex ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3121,137324,199853.84,200508.82,0,2023-09
+QWO,NHS West Yorkshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2674,117656,17427.73,17860.72,0,2023-04
+QHG,NHS Greater Manchester ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1796,98780,100520.02,98535.52,0,2023-04
+QJM,NHS Lincolnshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,640,32640,34141.24,35145.52,0,2023-07
+QOC,NHS Hampshire and Isle of Wight ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,650,18850,9170.45,9309.02,0,2023-02
+QE1,NHS Cheshire and Merseyside ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2168,88888,67959.91,67433.05,0,2023-04
+QKK,NHS South East London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,3240,158760,30032.96,30950.52,0,2023-01
+QE1,NHS Cheshire and Merseyside ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,644,25116,46687.63,47817.65,0,2023-01
+QMM,NHS Cambridgeshire and Peterborough ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2356,122512,173437.09,174679.97,0,2023-02
+QOP,NHS South Yorkshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4420,154700,48288.29,48606.2,0,2023-03
+QJG,NHS Suffolk and North East Essex ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,3106,86968,138133.28,137678.37,0,2023-05
+QUA,NHS Black Country ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,4741,222827,150181.6,149754.57,0,2023-01
+QYG,NHS Lancashire and South Cumbria ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2866,97444,95611.66,94781.76,0,2023-04
+QH8,NHS Mid and South Essex ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,1557,54495,75758.01,76898.84,0,2023-03
+QUA,NHS Black Country ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,495,27225,30628.47,29753.58,0,2023-10
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2431,119119,13006.13,13327.43,0,2023-02
+QJK,NHS Devon ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1100,53900,56334.41,57719.52,0,2023-06
+QE1,NHS Cheshire and Merseyside ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,4030,169260,107144.61,106129.45,0,2023-06
+QGH,NHS Coventry and Warwickshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3035,160855,76681.9,77013.18,0,2023-10
+QHG,NHS Greater Manchester ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1864,93200,109946.89,110369.89,0,2023-04
+QYY,NHS Surrey Heartlands ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,3981,167202,144400.39,142058.41,0,2023-06
+QJK,NHS Devon ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,1489,71472,73803.17,72320.06,0,2023-02
+QHL,NHS Birmingham and Solihull ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2206,112506,152469.98,156445.62,0,2023-04
+QE1,NHS Cheshire and Merseyside ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,305,16470,14129.99,14210.88,0,2023-09
+QJM,NHS Lincolnshire ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,2184,98280,156592.28,156220.38,0,2023-09
+QGH,NHS Coventry and Warwickshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1879,105224,117736.45,116111.63,0,2023-07
+QJG,NHS Suffolk and North East Essex ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4155,182820,30229.08,30478.03,0,2023-08
+QHG,NHS Greater Manchester ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1408,73216,57793.68,57980.77,0,2023-10
+QMJ,NHS Derby and Derbyshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1247,63597,74983.31,73058.19,0,2023-10
+QWO,NHS West Yorkshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1948,58440,40680.97,41340.72,0,2023-08
+QJM,NHS Lincolnshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3229,138847,242567.79,237138.94,0,2023-06
+QWO,NHS West Yorkshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,4321,207408,292629.85,286866.04,0,2023-02
+QM7,NHS Hertfordshire and West Essex ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4720,155760,141482.05,142520.87,0,2023-09
+QE1,NHS Cheshire and Merseyside ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3132,109620,128390.31,129533.59,0,2023-05
+QVV,NHS Kent and Medway ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4999,139972,196590.86,200943.68,0,2023-08
+QK1,NHS Herefordshire and Worcestershire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,4265,204720,94101.83,96118.94,0,2023-02
+QK1,NHS Herefordshire and Worcestershire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1019,49931,19208.31,18856.26,0,2023-10
+QUA,NHS Black Country ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3974,135116,189647.83,187986.86,0,2023-08
+QRV,NHS North Central London ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,403,12896,18130.11,18506.39,0,2023-04
+QH8,NHS Mid and South Essex ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,1253,36337,17203.8,16778.52,0,2023-10
+QMF,NHS North West London ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,202,11312,11746.45,11633.55,0,2023-10
+QJG,NHS Suffolk and North East Essex ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3729,175263,302694.56,296167.58,0,2023-04
+QK1,NHS Herefordshire and Worcestershire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,4972,159104,322247.63,316168.6,0,2023-07
+QMJ,NHS Derby and Derbyshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2216,73128,127232.48,128444.96,0,2023-09
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,613,21455,18175.47,18585.6,0,2023-10
+QOP,NHS South Yorkshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,4181,204869,137698.15,140655.62,0,2023-09
+QNQ,NHS North East and North Cumbria ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4963,143927,349220.9,348563.58,0,2023-08
+QUA,NHS Black Country ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1117,62552,55031.39,53970.79,0,2023-08
+QKK,NHS South East London ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3084,169620,11031.8,11012.1,0,2023-07
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2921,134366,192683.54,188080.91,0,2023-07
+QNQ,NHS North East and North Cumbria ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,2135,91805,134078.48,130858.69,0,2023-03
+QYG,NHS Lancashire and South Cumbria ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,4504,184664,90460.37,93226.57,0,2023-10
+QHG,NHS Greater Manchester ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1015,44660,691.28,684.93,0,2023-09
+QUE,NHS Thames Valley ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,923,29536,31675.52,31514.1,0,2023-06
+QM7,NHS Hertfordshire and West Essex ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,4675,182325,235782.87,229024.82,0,2023-07
+QMF,NHS North West London ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,4572,242316,200201.31,204136.41,0,2023-07
+QWE,NHS Dorset ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,4782,186498,294472.87,296283.82,0,2023-05
+QHL,NHS Birmingham and Solihull ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3708,196524,203343.47,207555.24,0,2023-04
+QJM,NHS Lincolnshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2822,149566,125896.04,124424.91,0,2023-07
+QF7,NHS Humber and North Yorkshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,93,4929,671.55,686.15,0,2023-07
+QKK,NHS South East London ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2205,77175,65982.89,65554.05,0,2023-02
+QXU,NHS South West London ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4318,159766,247380.0,245941.65,0,2023-10
+QMJ,NHS Derby and Derbyshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,137,4658,9565.26,9324.27,0,2023-08
+QJG,NHS Suffolk and North East Essex ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,4961,218284,201656.58,204956.32,0,2023-01
+QK1,NHS Herefordshire and Worcestershire ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,2009,96432,241.93,247.01,0,2023-06
+QSH,NHS Norfolk and Waveney ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,3287,131480,154415.91,154251.7,0,2023-06
+QE1,NHS Cheshire and Merseyside ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2380,121380,161962.71,158027.73,0,2023-09
+QVV,NHS Kent and Medway ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1903,89441,146224.85,146622.85,0,2023-05
+QMF,NHS North West London ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2188,72204,69708.78,71394.56,0,2023-01
+QE1,NHS Cheshire and Merseyside ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2835,87885,187154.91,182163.17,0,2023-05
+QM7,NHS Hertfordshire and West Essex ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4663,200509,291774.71,287335.83,0,2023-07
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,274,11782,2506.06,2572.82,0,2023-10
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,3428,133692,137640.24,141811.86,0,2023-06
+QM7,NHS Hertfordshire and West Essex ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,811,32440,44578.53,43735.98,0,2023-05
+QE1,NHS Cheshire and Merseyside ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3953,150214,114709.57,112058.38,0,2023-03
+QSH,NHS Norfolk and Waveney ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4137,210987,67350.87,66412.74,0,2023-04
+QM7,NHS Hertfordshire and West Essex ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1711,92394,34550.81,34306.69,0,2023-04
+QGH,NHS Coventry and Warwickshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,692,33908,52891.73,52915.02,0,2023-02
+QHG,NHS Greater Manchester ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,4000,156000,198673.97,198765.32,0,2023-01
+QSH,NHS Norfolk and Waveney ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4237,152532,137148.53,135120.35,0,2023-03
+QHL,NHS Birmingham and Solihull ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3516,151188,256913.83,264327.21,0,2023-09
+QVV,NHS Kent and Medway ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,3795,117645,211593.42,212101.57,0,2023-03
+QHG,NHS Greater Manchester ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3158,145268,25523.19,25736.91,0,2023-04
+QM7,NHS Hertfordshire and West Essex ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2203,77105,48952.15,47641.46,0,2023-09
+QOC,NHS Hampshire and Isle of Wight ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,4135,169535,70813.23,69970.59,0,2023-03
+QYY,NHS Surrey Heartlands ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2340,98280,33117.63,33867.17,0,2023-07
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1981,89145,68120.15,68610.51,0,2023-05
+QGH,NHS Coventry and Warwickshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,129,4257,4261.99,4357.56,0,2023-08
+QUE,NHS Thames Valley ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2105,94725,140677.4,144601.52,0,2023-05
+QNQ,NHS North East and North Cumbria ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,1815,98010,37811.91,37058.21,0,2023-01
+QNQ,NHS North East and North Cumbria ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2178,84942,63136.18,62919.14,0,2023-06
+QM7,NHS Hertfordshire and West Essex ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,3423,106113,97403.08,96364.74,0,2023-01
+QT1,NHS Nottingham and Nottinghamshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4460,147180,344933.43,349449.53,0,2023-10
+QUE,NHS Thames Valley ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3711,207816,23780.71,23619.63,0,2023-08
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2813,115333,142776.55,142165.49,0,2023-03
+QE1,NHS Cheshire and Merseyside ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2864,100240,72682.85,72021.63,0,2023-03
+QSH,NHS Norfolk and Waveney ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2272,127232,82753.89,80990.85,0,2023-07
+QYY,NHS Surrey Heartlands ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3738,153258,51416.05,50346.06,0,2023-09
+QHL,NHS Birmingham and Solihull ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,705,23970,9246.85,9472.48,0,2023-05
+QE1,NHS Cheshire and Merseyside ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,490,13720,30275.33,30231.83,0,2023-09
+QYG,NHS Lancashire and South Cumbria ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1322,39660,70903.54,69300.73,0,2023-05
+QMM,NHS Cambridgeshire and Peterborough ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2377,99834,116582.79,119220.35,0,2023-04
+QK1,NHS Herefordshire and Worcestershire ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,2973,163515,222471.58,217713.57,0,2023-01
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,4543,190806,50831.06,49499.08,0,2023-05
+QMJ,NHS Derby and Derbyshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3790,181920,232307.64,227165.16,0,2023-10
+QKK,NHS South East London ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2586,100854,98144.54,99778.14,0,2023-09
+QYG,NHS Lancashire and South Cumbria ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3046,124886,62786.44,63535.24,0,2023-05
+QHG,NHS Greater Manchester ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2867,106079,104588.18,107767.42,0,2023-03
+QJK,NHS Devon ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,124,6448,4223.84,4276.98,0,2023-05
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3110,105740,102995.69,102622.83,0,2023-09
+QMF,NHS North West London ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,3242,175068,96934.08,98332.48,0,2023-03
+QKK,NHS South East London ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2277,84249,118429.53,118202.98,0,2023-09
+QSH,NHS Norfolk and Waveney ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,610,20130,6562.82,6719.92,0,2023-04
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2279,113950,111497.92,113626.44,0,2023-08
+QOP,NHS South Yorkshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4432,124096,64704.99,66286.83,0,2023-01
+QSH,NHS Norfolk and Waveney ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,117,4095,830.0,854.89,0,2023-08
+QJM,NHS Lincolnshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2602,137906,171441.97,166468.26,0,2023-07
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,707,38178,41568.01,42469.85,0,2023-06
+QSH,NHS Norfolk and Waveney ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4499,193457,67291.59,65731.01,0,2023-02
+QM7,NHS Hertfordshire and West Essex ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,1049,54548,59591.32,60006.09,0,2023-01
+QSL,NHS Somerset ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1681,70602,96520.51,98930.7,0,2023-01
+QJM,NHS Lincolnshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2606,99028,33742.41,33286.58,0,2023-07
+QUA,NHS Black Country ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2497,84898,70219.29,72158.53,0,2023-08
+QJM,NHS Lincolnshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3606,137028,4784.95,4701.9,0,2023-04
+QUA,NHS Black Country ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,123,3567,5788.45,5722.95,0,2023-04
+QGH,NHS Coventry and Warwickshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2087,68871,84503.25,83570.88,0,2023-02
+QOC,NHS Hampshire and Isle of Wight ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,2962,142176,36803.22,36723.12,0,2023-01
+QNQ,NHS North East and North Cumbria ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,1956,74328,156275.87,153616.2,0,2023-08
+QVV,NHS Kent and Medway ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,224,11200,6874.89,6783.56,0,2023-04
+QM7,NHS Hertfordshire and West Essex ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3634,163530,86951.69,85935.73,0,2023-08
+QT1,NHS Nottingham and Nottinghamshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4503,175617,116685.66,116907.35,0,2023-03
+QK1,NHS Herefordshire and Worcestershire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1319,55398,30847.96,31292.28,0,2023-09
+QYY,NHS Surrey Heartlands ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4194,167760,251926.8,246268.55,0,2023-01
+QYY,NHS Surrey Heartlands ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2677,136527,14203.27,13816.01,0,2023-04
+QXU,NHS South West London ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,4125,214500,183404.94,182169.4,0,2023-09
+QUE,NHS Thames Valley ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,954,29574,38936.8,39976.15,0,2023-06
+QHL,NHS Birmingham and Solihull ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,1705,52855,64696.28,66292.25,0,2023-01
+QXU,NHS South West London ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4885,175860,19317.96,19647.18,0,2023-09
+QE1,NHS Cheshire and Merseyside ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,4075,228200,270805.78,271325.76,0,2023-04
+QF7,NHS Humber and North Yorkshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,3457,186678,103566.95,102287.74,0,2023-09
+QSH,NHS Norfolk and Waveney ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,626,33804,15670.28,15263.12,0,2023-01
+QNQ,NHS North East and North Cumbria ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4405,176200,67228.38,67122.89,0,2023-04
+QNX,NHS Northamptonshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4624,235824,209723.88,206672.06,0,2023-03
+QVV,NHS Kent and Medway ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,902,29766,57374.24,57202.75,0,2023-07
+QH8,NHS Mid and South Essex ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,4423,207881,155610.66,157001.78,0,2023-03
+QUE,NHS Thames Valley ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3095,126895,188496.71,189285.03,0,2023-06
+QUE,NHS Thames Valley ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4663,209835,81448.41,80170.3,0,2023-04
+QM7,NHS Hertfordshire and West Essex ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,3715,148600,417.58,429.57,0,2023-08
+QJG,NHS Suffolk and North East Essex ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4290,137280,336888.2,340941.83,0,2023-01
+QMM,NHS Cambridgeshire and Peterborough ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2629,73612,166644.83,162326.8,0,2023-04
+QSH,NHS Norfolk and Waveney ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,4607,211922,334221.52,341292.11,0,2023-09
+QWO,NHS West Yorkshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1328,42496,28910.36,28249.95,0,2023-06
+QNX,NHS Northamptonshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2510,75300,115136.78,114661.63,0,2023-05
+QJM,NHS Lincolnshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4002,132066,160278.95,156531.36,0,2023-06
+QNQ,NHS North East and North Cumbria ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,356,18156,22864.71,23028.38,0,2023-05
+QF7,NHS Humber and North Yorkshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,3607,147887,262344.86,268456.97,0,2023-06
+QR1,"NHS Leicester, Leicestershire and Rutland ICB",0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3183,92307,75688.71,77831.33,0,2023-01
+QGH,NHS Coventry and Warwickshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1858,59456,7792.47,7685.68,0,2023-09
+QMF,NHS North West London ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4762,209528,34609.38,34751.3,0,2023-10
+QMF,NHS North West London ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2803,84090,108425.32,106852.57,0,2023-03
+QMF,NHS North West London ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3314,145816,116749.5,115379.69,0,2023-02
+QHL,NHS Birmingham and Solihull ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1672,71896,53205.69,52978.95,0,2023-09
+QNX,NHS Northamptonshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2231,116012,77737.5,76885.28,0,2023-02
+QYG,NHS Lancashire and South Cumbria ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3519,137241,97227.84,98284.96,0,2023-07
+QOP,NHS South Yorkshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2914,136958,195060.23,191579.66,0,2023-03
+QGH,NHS Coventry and Warwickshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1962,66708,105414.06,107635.72,0,2023-01
+QYG,NHS Lancashire and South Cumbria ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2041,95927,154679.61,151331.38,0,2023-01
+QJG,NHS Suffolk and North East Essex ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,961,35557,33661.27,34653.58,0,2023-06
+QJM,NHS Lincolnshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,1719,77355,70998.27,72041.47,0,2023-04
+QWE,NHS Dorset ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,200,8000,9428.03,9336.42,0,2023-03
+QWO,NHS West Yorkshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,542,20054,8848.62,8745.5,0,2023-03
+QSH,NHS Norfolk and Waveney ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,118,3540,3625.58,3676.02,0,2023-08
+QYY,NHS Surrey Heartlands ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2446,134530,171715.52,172892.68,0,2023-01
+QXU,NHS South West London ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2634,113262,183027.37,182681.44,0,2023-02
+QMJ,NHS Derby and Derbyshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,3801,171045,273624.33,281712.49,0,2023-09
+QNX,NHS Northamptonshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2782,119626,85918.49,87723.82,0,2023-05
+QVV,NHS Kent and Medway ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2526,88410,207051.13,201271.56,0,2023-06
+QSH,NHS Norfolk and Waveney ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3221,180376,265248.62,257667.6,0,2023-05
+QSH,NHS Norfolk and Waveney ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2849,159544,87758.08,89710.57,0,2023-03
+QXU,NHS South West London ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,1913,78433,36160.7,36930.14,0,2023-10
+QMM,NHS Cambridgeshire and Peterborough ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3729,167805,39996.61,39634.02,0,2023-06
+QT1,NHS Nottingham and Nottinghamshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4341,138912,153271.35,149600.14,0,2023-05
+QGH,NHS Coventry and Warwickshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2650,79500,121456.91,118273.45,0,2023-03
+QUA,NHS Black Country ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,1242,63342,3016.82,3050.0,0,2023-06
+QRV,NHS North Central London ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,3679,187629,281350.75,274851.12,0,2023-05
+QSH,NHS Norfolk and Waveney ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,924,29568,13948.02,13731.79,0,2023-04
+QSH,NHS Norfolk and Waveney ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1941,91227,36609.35,36202.34,0,2023-10
+QVV,NHS Kent and Medway ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1148,50512,77581.32,77727.0,0,2023-08
+QYY,NHS Surrey Heartlands ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4075,175225,44349.09,45180.61,0,2023-07
+QWO,NHS West Yorkshire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,2260,92660,40828.96,40413.5,0,2023-01
+QT1,NHS Nottingham and Nottinghamshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1500,63000,104012.61,104075.41,0,2023-02
+QUE,NHS Thames Valley ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3552,142080,222077.54,220648.66,0,2023-04
+QXU,NHS South West London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,4735,222545,205041.66,203316.8,0,2023-07
+QWO,NHS West Yorkshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3749,157458,241290.08,248101.72,0,2023-02
+QNX,NHS Northamptonshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3290,167790,10575.18,10647.11,0,2023-09
+QF7,NHS Humber and North Yorkshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,3650,146000,262527.51,258286.29,0,2023-05
+QJG,NHS Suffolk and North East Essex ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3510,129870,167698.7,172303.9,0,2023-03
+QGH,NHS Coventry and Warwickshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,790,40290,31072.31,31681.02,0,2023-08
+QHL,NHS Birmingham and Solihull ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,2699,113358,5626.52,5642.2,0,2023-07
+QT1,NHS Nottingham and Nottinghamshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2098,79724,119000.35,116162.53,0,2023-02
+QK1,NHS Herefordshire and Worcestershire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,985,49250,35175.17,35466.83,0,2023-02
+QXU,NHS South West London ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,1359,54360,58255.65,59894.71,0,2023-10
+QK1,NHS Herefordshire and Worcestershire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1279,42207,87201.09,88914.29,0,2023-10
+QF7,NHS Humber and North Yorkshire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,2585,131835,158499.84,159012.58,0,2023-05
+QMJ,NHS Derby and Derbyshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1711,47908,84017.35,85280.64,0,2023-03
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4502,238606,2576.57,2518.73,0,2023-08
+QNX,NHS Northamptonshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,3947,165774,126468.07,129742.21,0,2023-10
+QHG,NHS Greater Manchester ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2328,109416,119413.91,117163.52,0,2023-09
+QJM,NHS Lincolnshire ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,1264,36656,64265.73,66103.18,0,2023-03
+QWO,NHS West Yorkshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2494,94772,178685.65,183655.01,0,2023-10
+QRV,NHS North Central London ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2379,111813,127377.1,125867.84,0,2023-03
+QMJ,NHS Derby and Derbyshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3000,87000,22349.94,22622.37,0,2023-10
+QYY,NHS Surrey Heartlands ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,3550,191700,154548.15,156493.37,0,2023-02
+QHL,NHS Birmingham and Solihull ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2746,120824,89470.11,91055.32,0,2023-05
+QJM,NHS Lincolnshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,945,43470,55620.14,55193.02,0,2023-01
+QYG,NHS Lancashire and South Cumbria ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2402,98482,115800.3,117089.54,0,2023-10
+QVV,NHS Kent and Medway ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4659,200337,195462.77,193928.51,0,2023-10
+QJK,NHS Devon ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,1956,97800,44756.02,45594.35,0,2023-10
+QUA,NHS Black Country ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,1016,51816,70185.79,68946.55,0,2023-08
+QRV,NHS North Central London ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,2784,108576,125968.89,124938.12,0,2023-01
+QHG,NHS Greater Manchester ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2134,113102,11638.74,11779.9,0,2023-05
+QUE,NHS Thames Valley ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,2780,105640,88614.21,88249.27,0,2023-02
+QOP,NHS South Yorkshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2757,148878,75491.09,74717.88,0,2023-04
+QWE,NHS Dorset ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3994,127808,205269.68,200552.0,0,2023-03
+QOC,NHS Hampshire and Isle of Wight ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,508,27432,21283.36,21200.75,0,2023-07
+QUE,NHS Thames Valley ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,203,6902,9290.76,9385.52,0,2023-09
+QVV,NHS Kent and Medway ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2347,126738,6256.9,6080.46,0,2023-03
+QK1,NHS Herefordshire and Worcestershire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3241,106953,157831.3,154452.55,0,2023-10
+QMM,NHS Cambridgeshire and Peterborough ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,2274,93234,16359.84,15997.92,0,2023-01
+QYY,NHS Surrey Heartlands ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1820,80080,43117.45,44144.52,0,2023-05
+QWO,NHS West Yorkshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,3685,162140,7702.06,7710.08,0,2023-02
+QH8,NHS Mid and South Essex ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2836,121948,166487.8,166252.11,0,2023-04
+QUE,NHS Thames Valley ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4278,209622,333741.93,339751.72,0,2023-02
+QWO,NHS West Yorkshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4329,134199,1902.55,1854.45,0,2023-07
+QYG,NHS Lancashire and South Cumbria ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,427,13237,17973.24,17803.41,0,2023-08
+QMM,NHS Cambridgeshire and Peterborough ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,2607,125136,184091.96,186091.92,0,2023-10
+QT1,NHS Nottingham and Nottinghamshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,4410,167580,275539.83,272739.49,0,2023-05
+QSH,NHS Norfolk and Waveney ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2291,71021,3044.15,3021.86,0,2023-03
+QH8,NHS Mid and South Essex ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4494,175266,194994.54,197710.46,0,2023-04
+QJG,NHS Suffolk and North East Essex ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1453,43590,37148.76,36294.58,0,2023-04
+QSL,NHS Somerset ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,287,12341,20182.89,20742.37,0,2023-03
+QXU,NHS South West London ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3543,141720,51316.09,51021.83,0,2023-02
+QSL,NHS Somerset ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2609,99142,172844.17,170664.12,0,2023-06
+QYG,NHS Lancashire and South Cumbria ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1129,33870,75287.09,73437.83,0,2023-10
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2592,127008,135856.92,133718.81,0,2023-08
+QWE,NHS Dorset ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1227,67485,86658.26,87934.79,0,2023-04
+QYY,NHS Surrey Heartlands ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,2756,146068,187829.81,189825.7,0,2023-03
+QJK,NHS Devon ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3943,122233,110855.82,111114.22,0,2023-02
+QK1,NHS Herefordshire and Worcestershire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,4757,152224,192444.18,193539.39,0,2023-06
+QNQ,NHS North East and North Cumbria ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,631,33443,15259.15,15294.96,0,2023-09
+QRV,NHS North Central London ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2046,92070,26172.8,26200.51,0,2023-10
+QE1,NHS Cheshire and Merseyside ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,4891,200531,305801.11,306991.86,0,2023-04
+QOC,NHS Hampshire and Isle of Wight ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,1467,71883,79762.66,78633.33,0,2023-04
+QJK,NHS Devon ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4933,207186,125632.12,128740.0,0,2023-10
+QSL,NHS Somerset ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,3374,101220,163416.56,161617.67,0,2023-05
+QXU,NHS South West London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,553,16590,9460.9,9670.41,0,2023-08
+QHG,NHS Greater Manchester ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,3760,169200,88560.45,87950.57,0,2023-03
+QSL,NHS Somerset ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2643,97791,123685.07,120692.82,0,2023-04
+QMM,NHS Cambridgeshire and Peterborough ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,781,35926,601.83,584.76,0,2023-06
+QMF,NHS North West London ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,561,21879,41581.31,40445.83,0,2023-05
+QHG,NHS Greater Manchester ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,948,52140,20866.85,21470.8,0,2023-06
+QKK,NHS South East London ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2656,132800,80919.93,81499.07,0,2023-07
+QJM,NHS Lincolnshire ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,1189,40426,53973.96,52884.56,0,2023-08
+QYY,NHS Surrey Heartlands ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,2413,132715,126589.06,129429.17,0,2023-03
+QE1,NHS Cheshire and Merseyside ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,4037,197813,145430.7,141275.36,0,2023-03
+QYG,NHS Lancashire and South Cumbria ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,3785,211960,240464.74,238967.42,0,2023-07
+QKK,NHS South East London ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3772,165968,130663.09,128201.08,0,2023-03
+QXU,NHS South West London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1572,64452,76449.13,76093.29,0,2023-04
+QNX,NHS Northamptonshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3415,153675,153192.44,157604.14,0,2023-05
+QWO,NHS West Yorkshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3069,95139,146546.94,142596.41,0,2023-08
+QYG,NHS Lancashire and South Cumbria ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,2339,98238,96980.31,96844.59,0,2023-09
+QYG,NHS Lancashire and South Cumbria ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,689,33761,35579.29,34954.1,0,2023-08
+QMM,NHS Cambridgeshire and Peterborough ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2864,128880,178106.27,178439.57,0,2023-01
+QH8,NHS Mid and South Essex ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,2765,113365,80486.52,78243.62,0,2023-10
+QJG,NHS Suffolk and North East Essex ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,339,16950,25405.3,25030.7,0,2023-03
+QM7,NHS Hertfordshire and West Essex ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,4786,157938,221600.18,219541.06,0,2023-08
+QJG,NHS Suffolk and North East Essex ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2399,103157,16060.85,16055.46,0,2023-01
+QSH,NHS Norfolk and Waveney ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2351,84636,156675.56,161379.42,0,2023-03
+QUA,NHS Black Country ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4897,249747,59433.73,59624.58,0,2023-03
+QMJ,NHS Derby and Derbyshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,4022,132726,262875.12,257286.63,0,2023-04
+QOC,NHS Hampshire and Isle of Wight ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4928,266112,61174.17,61189.05,0,2023-03
+QRV,NHS North Central London ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,3655,186405,183322.76,186559.3,0,2023-04
+QVV,NHS Kent and Medway ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,1000,29000,13409.31,13491.27,0,2023-05
+QMM,NHS Cambridgeshire and Peterborough ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1964,78560,106746.49,107455.24,0,2023-09
+QM7,NHS Hertfordshire and West Essex ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,3611,101108,85175.89,83683.11,0,2023-09
+QXU,NHS South West London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,386,11966,28575.82,28342.13,0,2023-09
+QKK,NHS South East London ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2794,100584,58460.34,59904.24,0,2023-05
+QMF,NHS North West London ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4872,253344,75621.47,76366.47,0,2023-04
+QMJ,NHS Derby and Derbyshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,136,6664,102.97,105.71,0,2023-09
+QRV,NHS North Central London ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,901,44149,31651.45,32193.43,0,2023-09
+QJG,NHS Suffolk and North East Essex ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,328,9184,15833.02,16265.47,0,2023-04
+QJM,NHS Lincolnshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1032,30960,69152.14,70722.57,0,2023-02
+QMJ,NHS Derby and Derbyshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2125,78625,81576.2,79495.72,0,2023-03
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2699,97164,34298.23,35197.89,0,2023-07
+QF7,NHS Humber and North Yorkshire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,2775,80475,58614.63,57534.81,0,2023-07
+QMJ,NHS Derby and Derbyshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4078,138652,195419.32,199263.81,0,2023-02
+QJK,NHS Devon ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4478,232856,155805.13,154746.97,0,2023-03
+QNQ,NHS North East and North Cumbria ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,896,25984,5332.67,5309.94,0,2023-05
+QM7,NHS Hertfordshire and West Essex ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4127,132064,209233.71,215693.28,0,2023-01
+QWO,NHS West Yorkshire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,1291,64550,33928.78,34151.45,0,2023-05
+QHG,NHS Greater Manchester ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,3966,162606,130144.43,128389.85,0,2023-08
+QE1,NHS Cheshire and Merseyside ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,77,3080,5990.09,5877.95,0,2023-04
+QWE,NHS Dorset ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4435,172965,117196.95,118600.03,0,2023-10
+QF7,NHS Humber and North Yorkshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4429,243595,331921.36,340492.44,0,2023-06
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,1496,67320,4817.16,4850.87,0,2023-04
+QT1,NHS Nottingham and Nottinghamshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,924,44352,50906.73,50947.99,0,2023-07
+QSL,NHS Somerset ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,342,11628,748.97,727.31,0,2023-03
+QNX,NHS Northamptonshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,566,29998,24219.54,24502.2,0,2023-07
+QSL,NHS Somerset ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,2829,82041,77635.86,76619.83,0,2023-01
+QMF,NHS North West London ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4335,182070,333291.31,326049.11,0,2023-04
+QGH,NHS Coventry and Warwickshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,640,18560,37647.37,37672.47,0,2023-04
+QOP,NHS South Yorkshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,425,14875,23327.94,23856.79,0,2023-10
+QMJ,NHS Derby and Derbyshire ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,847,35574,42283.61,41449.6,0,2023-05
+QE1,NHS Cheshire and Merseyside ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,4122,193734,259199.06,263618.8,0,2023-02
+QT1,NHS Nottingham and Nottinghamshire ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,3343,127034,32961.41,32601.32,0,2023-06
+QHL,NHS Birmingham and Solihull ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,423,19458,5749.69,5904.43,0,2023-04
+QSH,NHS Norfolk and Waveney ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,1426,71300,41441.12,42291.16,0,2023-07
+QNX,NHS Northamptonshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1142,35402,72867.82,72294.4,0,2023-01
+QXU,NHS South West London ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4039,121170,2405.83,2453.01,0,2023-01
+QYG,NHS Lancashire and South Cumbria ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3459,172950,227148.57,223493.61,0,2023-05
+QHL,NHS Birmingham and Solihull ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2269,99836,80603.71,81884.78,0,2023-03
+QMJ,NHS Derby and Derbyshire ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4934,162822,285136.4,283232.23,0,2023-01
+QYG,NHS Lancashire and South Cumbria ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3480,97440,152547.41,155420.49,0,2023-06
+QNQ,NHS North East and North Cumbria ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4471,196724,80057.55,78779.75,0,2023-06
+QJM,NHS Lincolnshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,1636,50716,105453.17,104293.98,0,2023-01
+QWE,NHS Dorset ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1358,66542,97567.18,100249.7,0,2023-03
+QYY,NHS Surrey Heartlands ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3610,129960,98556.66,96784.61,0,2023-04
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,479,21555,6895.62,6779.49,0,2023-02
+QJK,NHS Devon ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,630,35280,11867.87,11907.29,0,2023-02
+QUE,NHS Thames Valley ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,2718,95130,167672.85,169440.46,0,2023-04
+QNQ,NHS North East and North Cumbria ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1688,67520,117307.77,120388.29,0,2023-07
+QJK,NHS Devon ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,1237,42058,91584.63,91832.63,0,2023-07
+QXU,NHS South West London ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,3799,193749,58810.45,59313.7,0,2023-03
+QSH,NHS Norfolk and Waveney ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,1092,31668,58906.52,60505.12,0,2023-06
+QHL,NHS Birmingham and Solihull ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3806,156046,51950.62,52442.82,0,2023-08
+QJG,NHS Suffolk and North East Essex ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,1442,66332,114303.09,111919.18,0,2023-03
+QYG,NHS Lancashire and South Cumbria ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4057,223135,324930.27,323154.58,0,2023-09
+QT6,"NHS Bristol, North Somerset and South Gloucestershire ICB",0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3557,181407,244594.35,248351.94,0,2023-01
+QKK,NHS South East London ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,4897,156704,366569.58,358014.78,0,2023-04
+QRV,NHS North Central London ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3905,199155,233481.46,240203.0,0,2023-01
+QMF,NHS North West London ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3756,161508,72808.77,72554.16,0,2023-02
+QHG,NHS Greater Manchester ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,1137,44343,27224.22,26985.17,0,2023-04
+QYG,NHS Lancashire and South Cumbria ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,2547,84051,146460.04,143380.89,0,2023-08
+QOP,NHS South Yorkshire ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,1185,65175,65431.67,66692.37,0,2023-08
+QYY,NHS Surrey Heartlands ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,629,25160,44513.52,44964.32,0,2023-01
+QWO,NHS West Yorkshire ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,2260,113000,171501.8,171066.25,0,2023-07
+QJM,NHS Lincolnshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2800,142800,209026.12,208841.46,0,2023-10
+QYY,NHS Surrey Heartlands ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3187,124293,115543.65,118816.76,0,2023-02
+QYY,NHS Surrey Heartlands ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,598,26910,33350.53,33952.07,0,2023-09
+QOC,NHS Hampshire and Isle of Wight ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,980,47040,38554.8,37565.0,0,2023-09
+QJM,NHS Lincolnshire ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,2939,164584,63758.58,63076.5,0,2023-06
+QSH,NHS Norfolk and Waveney ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,3104,121056,112522.37,112512.58,0,2023-02
+QUA,NHS Black Country ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4415,247240,104291.63,103540.23,0,2023-09
+QE1,NHS Cheshire and Merseyside ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,765,22950,23494.71,23956.38,0,2023-08
+QE1,NHS Cheshire and Merseyside ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,2310,71610,128862.36,128890.75,0,2023-03
+QJM,NHS Lincolnshire ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,2451,100491,190594.31,190121.65,0,2023-01
+QHL,NHS Birmingham and Solihull ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,3491,146622,200201.1,206119.0,0,2023-06
+QT1,NHS Nottingham and Nottinghamshire ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,1953,105462,149324.68,148039.65,0,2023-01
+QRV,NHS North Central London ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,2723,117089,130895.74,129367.67,0,2023-06
+QSL,NHS Somerset ICB,0403010P0,Sertraline hydrochloride,0403010P0AAAAAA,Sertraline 50mg tablets,04: Central nervous system,4696,150272,333595.68,337514.32,0,2023-05
+QM7,NHS Hertfordshire and West Essex ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,3096,114552,185542.7,190722.9,0,2023-08
+QVV,NHS Kent and Medway ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,1412,66364,105727.42,104400.62,0,2023-08
+QJG,NHS Suffolk and North East Essex ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,1307,43131,24287.41,24974.99,0,2023-03
+QUE,NHS Thames Valley ICB,0205051R0,Amlodipine,0205051R0AAABAB,Amlodipine 5mg tablets,02: Cardiovascular system,3661,131796,106580.9,108500.34,0,2023-03
+QWO,NHS West Yorkshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1261,49179,46599.6,45307.08,0,2023-06
+QMM,NHS Cambridgeshire and Peterborough ICB,0601011L0,Semaglutide,0601011L0AAADAD,Semaglutide 0.5mg/dose inj,06: Endocrine system,3364,144652,212460.37,206901.48,0,2023-01
+QUE,NHS Thames Valley ICB,0601011E0,Liraglutide,0601011E0AAADAD,Liraglutide 6mg/ml inj,06: Endocrine system,4524,199056,121681.33,120199.62,0,2023-01
+QWE,NHS Dorset ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,1254,66462,58144.19,56758.55,0,2023-10
+QSL,NHS Somerset ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,3973,222488,13260.83,13120.69,0,2023-02
+QUA,NHS Black Country ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,3340,156980,224006.95,224735.46,0,2023-01
+QYG,NHS Lancashire and South Cumbria ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1648,75808,70655.75,69483.08,0,2023-01
+QSH,NHS Norfolk and Waveney ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,734,33030,50420.87,49890.84,0,2023-01
+QYG,NHS Lancashire and South Cumbria ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,1642,70606,42116.56,41852.69,0,2023-07
+QF7,NHS Humber and North Yorkshire ICB,0212000B0,Atorvastatin,0212000B0AAABAB,Atorvastatin 20mg tablets,02: Cardiovascular system,1261,63050,85476.31,86150.19,0,2023-07
+QYY,NHS Surrey Heartlands ICB,0601023A0,Metformin hydrochloride,0601023A0AAABAB,Metformin 500mg tablets,06: Endocrine system,2875,112125,70826.51,71058.55,0,2023-05
+QYG,NHS Lancashire and South Cumbria ICB,0601011D0,Dulaglutide,0601011D0AAACAC,Dulaglutide 0.75mg inj,06: Endocrine system,3454,183062,119994.92,122465.36,0,2023-08
+QKK,NHS South East London ICB,0501013B0,Amoxicillin,0501013B0AAABAB,Amoxicillin 500mg capsules,05: Infections,4860,228420,33316.71,33911.28,0,2023-03
+QWE,NHS Dorset ICB,0407010H0,Paracetamol,0407010H0AAABAB,Paracetamol 500mg tablets,04: Central nervous system,591,27186,34880.38,35763.49,0,2023-06
+QRV,NHS North Central London ICB,0205010F0,Lisinopril,0205010F0AAABAB,Lisinopril 10mg tablets,02: Cardiovascular system,1482,66690,55092.25,54868.66,0,2023-07

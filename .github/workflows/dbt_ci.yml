@@ -1,0 +1,76 @@
+name: dbt CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Python unit tests
+        run: pytest ingestion/tests/ -v --tb=short
+
+      - name: Create data directory
+        run: mkdir -p data
+
+      - name: Write dbt profiles.yml for CI
+        run: |
+          cat > dbt_project/profiles.yml <<'EOF'
+          nhs_prescribing_intelligence:
+            target: ci
+            outputs:
+              ci:
+                type: duckdb
+                path: ../data/ci_test.duckdb
+                threads: 1
+          EOF
+
+      - name: Install dbt packages
+        working-directory: dbt_project
+        run: dbt deps --profiles-dir .
+
+      - name: Load CI seed data
+        working-directory: dbt_project
+        run: dbt seed --profiles-dir . --vars '{"use_ci_seed": true}'
+
+      - name: Run bronze and silver models
+        working-directory: dbt_project
+        run: dbt run --select bronze silver --profiles-dir . --vars '{"use_ci_seed": true}'
+
+      - name: Run ICB snapshot
+        working-directory: dbt_project
+        run: dbt snapshot --profiles-dir . --vars '{"use_ci_seed": true}'
+
+      - name: Run gold models
+        working-directory: dbt_project
+        run: dbt run --select gold --profiles-dir . --vars '{"use_ci_seed": true}'
+
+      - name: Run dbt tests
+        working-directory: dbt_project
+        run: dbt test --profiles-dir . --vars '{"use_ci_seed": true}'
+
+      - name: Upload dbt artefacts on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dbt-logs
+          path: |
+            dbt_project/logs/
+            dbt_project/target/run_results.json
+          retention-days: 3

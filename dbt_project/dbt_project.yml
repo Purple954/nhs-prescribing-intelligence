@@ -1,0 +1,71 @@
+name: nhs_prescribing_intelligence
+version: "1.0.0"
+config-version: 2
+
+profile: nhs_prescribing_intelligence
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  nhs_prescribing_intelligence:
+    bronze:
+      +schema: bronze
+      +materialized: view
+
+    silver:
+      +schema: silver
+      +materialized: table
+
+    gold:
+      +schema: gold
+      dim_date:
+        +materialized: table
+      dim_drug:
+        +materialized: table
+      dim_icb:
+        +materialized: table
+      fct_prescribing:
+        +materialized: incremental
+        +incremental_strategy: append
+      mart_glp1_trend:
+        +materialized: table
+      mart_icb_comparison:
+        +materialized: table
+      mart_drug_cost_drivers:
+        +materialized: table
+
+snapshots:
+  nhs_prescribing_intelligence:
+    +target_schema: gold
+    +strategy: check
+    +unique_key: icb_ods_code
+    +check_cols: all
+
+seeds:
+  nhs_prescribing_intelligence:
+    +schema: bronze
+    ci_prescribing_sample:
+      +column_types:
+        ICB_CODE: varchar
+        ICB_NAME: varchar
+        BNF_CHEMICAL_SUBSTANCE: varchar
+        CHEMICAL_SUBSTANCE_BNF_DESCR: varchar
+        BNF_CODE: varchar
+        BNF_DESCRIPTION: varchar
+        BNF_CHAPTER_PLUS_CODE: varchar
+        TOTAL_ITEMS: varchar
+        TOTAL_QUANTITY: varchar
+        ACTUAL_COST: varchar
+        NIC: varchar
+        UNIDENTIFIED: varchar
+        _source_month: varchar

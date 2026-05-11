@@ -1,0 +1,240 @@
+version: 2
+
+models:
+  - name: dim_date
+    description: >
+      Calendar dimension covering the full ingestion window (January 2023 to
+      December 2024). One row per calendar month with NHS financial year and
+      quarter attributes.
+    columns:
+      - name: date_key
+        description: Integer surrogate key in YYYYMM format (e.g. 202301).
+        tests:
+          - not_null
+          - unique
+      - name: year_month
+        description: Month in YYYY-MM string format (e.g. 2023-01).
+        tests:
+          - not_null
+          - unique
+      - name: year
+        description: Calendar year.
+        tests:
+          - not_null
+      - name: month_number
+        description: Calendar month number (1–12).
+        tests:
+          - not_null
+          - dbt_expectations.expect_column_values_to_be_between:
+              min_value: 1
+              max_value: 12
+              strictly: false
+      - name: quarter
+        description: Calendar quarter (1–4).
+        tests:
+          - not_null
+          - accepted_values:
+              values: [1, 2, 3, 4]
+      - name: financial_year
+        description: NHS financial year in YYYY/YY format (e.g. 2023/24).
+        tests:
+          - not_null
+      - name: is_complete_month
+        description: True for all months in the ingestion window.
+        tests:
+          - not_null
+
+  - name: dim_drug
+    description: >
+      BNF chemical substance dimension. One row per unique BNF chemical
+      substance code with GLP-1 agonist, antidiabetic, and broad therapeutic
+      category flags.
+    columns:
+      - name: drug_key
+        description: MD5 surrogate key derived from bnf_chem_code.
+        tests:
+          - not_null
+          - unique
+      - name: bnf_chem_code
+        description: BNF chemical substance code (natural key).
+        tests:
+          - not_null
+          - unique
+      - name: bnf_chem_name
+        description: BNF chemical substance name.
+        tests:
+          - not_null
+      - name: is_glp1_agonist
+        description: True if the substance is a GLP-1 receptor agonist.
+        tests:
+          - not_null
+          - accepted_values:
+              values: [true, false]
+      - name: is_antidiabetic
+        description: True if the substance is in BNF section 0601 (antidiabetics).
+        tests:
+          - not_null
+          - accepted_values:
+              values: [true, false]
+      - name: drug_type
+        description: Broad therapeutic category from BNF chapter.
+        tests:
+          - not_null
+
+  - name: dim_icb
+    description: >
+      ICB geography dimension implementing SCD Type 2 via the
+      snap_icb_reference snapshot. Tracks ICB name changes over time.
+      is_current_record = true identifies the active version.
+    columns:
+      - name: icb_key
+        description: MD5 surrogate key derived from icb_ods_code and valid_from.
+        tests:
+          - not_null
+          - unique
+      - name: icb_ods_code
+        description: ICB ODS code (natural key).
+        tests:
+          - not_null
+      - name: icb_name
+        description: ICB name as at valid_from.
+        tests:
+          - not_null
+      - name: nhs_region_name
+        description: NHS England region name.
+        tests:
+          - not_null
+      - name: is_current_record
+        description: True for the current (active) version of each ICB record.
+        tests:
+          - not_null
+
+  - name: fct_prescribing
+    description: >
+      Incremental fact table. Grain is one row per ICB × BNF chemical substance
+      × month. Aggregated from the product-level silver_prescribing table.
+      Loaded with an append-only incremental strategy; months already present
+      are skipped on each run.
+    columns:
+      - name: prescription_key
+        description: MD5 surrogate key derived from _source_month, icb_code, bnf_chem_code.
+        tests:
+          - not_null
+          - unique
+      - name: date_key
+        description: Foreign key to dim_date.
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_key
+      - name: drug_key
+        description: Foreign key to dim_drug.
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_drug')
+              field: drug_key
+      - name: icb_key
+        description: Foreign key to dim_icb (current record only).
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_icb')
+              field: icb_key
+      - name: items_dispensed
+        description: Total items dispensed for this ICB × drug × month.
+        tests:
+          - not_null
+          - dbt_expectations.expect_column_values_to_be_between:
+              min_value: 0
+              strictly: true
+      - name: net_ingredient_cost_gbp
+        description: Net ingredient cost in GBP.
+        tests:
+          - not_null
+          - dbt_expectations.expect_column_values_to_be_between:
+              min_value: 0
+              strictly: false
+      - name: cost_per_item_gbp
+        description: Net ingredient cost per item (NULL when items_dispensed is 0).
+
+  - name: mart_glp1_trend
+    description: >
+      Monthly GLP-1 prescribing trend by ICB. Grain is one row per ICB × calendar month.
+      Includes month-on-month and year-on-year absolute and percentage changes for items
+      and cost. MoM/YoY columns are NULL for the first month (and first twelve months for
+      YoY) per ICB where no prior period exists.
+    columns:
+      - name: date_key
+        tests:
+          - not_null
+      - name: year_month
+        tests:
+          - not_null
+      - name: icb_ods_code
+        tests:
+          - not_null
+      - name: glp1_items
+        tests:
+          - not_null
+          - dbt_expectations.expect_column_values_to_be_between:
+              min_value: 0
+              strictly: false
+      - name: glp1_cost_gbp
+        tests:
+          - not_null
+          - dbt_expectations.expect_column_values_to_be_between:
+              min_value: 0
+              strictly: false
+      - name: total_items
+        tests:
+          - not_null
+      - name: glp1_share_pct
+        description: GLP-1 items as a percentage of all items for this ICB and month.
+
+  - name: mart_icb_comparison
+    description: >
+      12-month summary for the 2024 calendar year, one row per ICB. Includes total items,
+      total cost, cost per item, GLP-1 share, antidiabetic share, and league-table ranks
+      across all ICBs for cost per item and GLP-1 share.
+    columns:
+      - name: icb_ods_code
+        tests:
+          - not_null
+          - unique
+      - name: total_items
+        tests:
+          - not_null
+      - name: total_cost_gbp
+        tests:
+          - not_null
+      - name: cost_per_item_gbp
+        description: Total NIC divided by total items. NULL if total_items is 0.
+      - name: months_included
+        description: Number of distinct months of data included in the summary (should be 12).
+        tests:
+          - not_null
+
+  - name: mart_drug_cost_drivers
+    description: >
+      BNF section cost ranked by total cost and absolute YoY cost growth within each
+      NHS financial year. Grain is one row per BNF section × financial year. Prior-year
+      columns are NULL for the first financial year where no prior period exists.
+    columns:
+      - name: financial_year
+        tests:
+          - not_null
+      - name: bnf_section_code
+        tests:
+          - not_null
+      - name: total_cost_gbp
+        tests:
+          - not_null
+          - dbt_expectations.expect_column_values_to_be_between:
+              min_value: 0
+              strictly: false
+      - name: cost_rank
+        description: Rank of this BNF section by total cost within the financial year (1 = most expensive).
+        tests:
+          - not_null

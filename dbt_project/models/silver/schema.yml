@@ -1,0 +1,110 @@
+version: 2
+
+models:
+  - name: silver_prescribing
+    description: >
+      Cleaned, typed, and deduplicated prescribing data at the ICB × BNF product
+      × month grain. Casts all VARCHAR source columns to appropriate types,
+      derives BNF chapter and section codes, and filters out zero-item rows.
+    columns:
+      - name: icb_code
+        description: ICB ODS code, upper-cased and trimmed.
+        tests:
+          - not_null
+      - name: bnf_code
+        description: Full BNF product code, upper-cased and trimmed.
+        tests:
+          - not_null
+      - name: _source_month
+        description: Month of prescribing data in YYYY-MM format.
+        tests:
+          - not_null
+      - name: row_hash
+        description: MD5 hash of icb_code || bnf_code || _source_month for deduplication audits.
+        tests:
+          - not_null
+          - unique
+      - name: items_dispensed
+        description: Number of prescription items dispensed. Always > 0 after filtering.
+        tests:
+          - not_null
+          - dbt_expectations.expect_column_values_to_be_between:
+              min_value: 1
+              strictly: false
+      - name: net_ingredient_cost_gbp
+        description: Net ingredient cost in GBP (NIC).
+        tests:
+          - not_null
+          - dbt_expectations.expect_column_values_to_be_between:
+              min_value: 0
+              strictly: false
+      - name: bnf_chapter_code
+        description: Two-character BNF chapter code derived from bnf_code.
+        tests:
+          - not_null
+      - name: bnf_section_code
+        description: Four-character BNF section code derived from bnf_code.
+        tests:
+          - not_null
+
+  - name: silver_drug_reference
+    description: >
+      Deduplicated BNF chemical substance reference table. One row per unique
+      BNF chemical substance code. Includes GLP-1 agonist and antidiabetic
+      classification flags derived from BNF section codes.
+    columns:
+      - name: bnf_chem_code
+        description: BNF chemical substance code (primary key).
+        tests:
+          - not_null
+          - unique
+      - name: bnf_chem_name
+        description: Most recently observed name for the chemical substance.
+        tests:
+          - not_null
+      - name: is_glp1_agonist
+        description: True if this chemical substance is a GLP-1 receptor agonist.
+        tests:
+          - not_null
+          - accepted_values:
+              values: [true, false]
+      - name: is_antidiabetic
+        description: True if this chemical substance is in BNF section 0601 (antidiabetics).
+        tests:
+          - not_null
+          - accepted_values:
+              values: [true, false]
+      - name: drug_type
+        description: Broad therapeutic category derived from BNF chapter code.
+        tests:
+          - not_null
+
+  - name: silver_icb_reference
+    description: >
+      Deduplicated ICB reference table with one row per ICB ODS code.
+      NHS England region is derived from the ODS code using a lookup maintained
+      against the NHS ODS portal (January 2023 onwards).
+    columns:
+      - name: icb_ods_code
+        description: ICB ODS code (primary key).
+        tests:
+          - not_null
+          - unique
+      - name: icb_name
+        description: Most recently observed ICB name.
+        tests:
+          - not_null
+      - name: nhs_region_name
+        description: NHS England region name derived from ODS code.
+        tests:
+          - not_null
+          - accepted_values:
+              values:
+                - North West
+                - North East and Yorkshire
+                - Midlands
+                - East of England
+                - South East
+                - London
+                - South West
+                - Unknown Region

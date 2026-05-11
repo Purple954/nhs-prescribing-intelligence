@@ -1,0 +1,10 @@
+nhs_prescribing_intelligence:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/nhs_prescribing.duckdb
+      threads: 4
+      extensions:
+        - httpfs
+        - parquet
