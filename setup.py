@@ -1,4 +1,4 @@
-"""NHS Prescribing Intelligence Platform — pipeline orchestrator.
+"""NHS Prescribing Intelligence Platform pipeline orchestrator.
 
 Runs the full ingestion → dbt pipeline, or either stage in isolation.
 
@@ -95,7 +95,7 @@ def run_ingestion(settings, year_months: list[str]) -> tuple[int, int]:
 
         for ym in year_months:
             if ym in already_loaded:
-                logger.info("Month %s already in bronze — skipping download", ym)
+                logger.info("Month %s already in bronze, skipping", ym)
                 loaded += 1
                 continue
 
@@ -206,7 +206,7 @@ def main() -> int:
             return 2
 
         if failed > 0:
-            logger.warning("%d month(s) failed — pipeline continues with partial data", failed)
+            logger.warning("%d month(s) failed, pipeline continues with partial data", failed)
             exit_code = 1
 
     # ── dbt ──────────────────────────────────────────────────────────────────

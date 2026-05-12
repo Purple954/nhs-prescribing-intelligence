@@ -22,7 +22,7 @@ models:
         tests:
           - not_null
       - name: month_number
-        description: Calendar month number (1–12).
+        description: Calendar month number (1-12).
         tests:
           - not_null
           - dbt_expectations.expect_column_values_to_be_between:
@@ -30,7 +30,7 @@ models:
               max_value: 12
               strictly: false
       - name: quarter
-        description: Calendar quarter (1–4).
+        description: Calendar quarter (1-4).
         tests:
           - not_null
           - accepted_values:

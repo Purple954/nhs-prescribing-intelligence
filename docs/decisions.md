@@ -62,7 +62,7 @@ Implement SCD Type 2 on `dim_icb` using a dbt snapshot (`snap_icb_reference`). T
 
 - Historical prescribing data retains the ICB name that was current at the time of dispensing, even if the ICB is later renamed.
 - The snapshot must be run before gold models on each pipeline execution. The CI workflow and `setup.py` both enforce this ordering.
-- The current 2023–2024 dataset is entirely post-ICB transition, so there are no STP rows in the fact table. The SCD machinery exists to handle future changes.
+- The current 2023-2024 dataset is entirely post-ICB transition, so there are no STP rows in the fact table. The SCD machinery exists to handle future changes.
 
 ---
 

@@ -1,4 +1,4 @@
--- National GLP-1 prescribing trend, January 2023 – December 2024.
+-- National GLP-1 prescribing trend, January 2023 to December 2024.
 --
 -- Answers: How has GLP-1 prescribing (semaglutide, liraglutide, dulaglutide)
 -- changed nationally month over month since 2023?

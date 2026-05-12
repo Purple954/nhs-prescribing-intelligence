@@ -29,7 +29,7 @@ models:
   - name: bronze_prescribing_raw
     description: >
       Passthrough view over the raw loaded table (or the CI seed when
-      use_ci_seed=true). Applies no transformations — all downstream cleaning
+      use_ci_seed=true). Applies no transformations; all downstream cleaning
       happens in the silver layer.
     columns:
       - name: ICB_CODE

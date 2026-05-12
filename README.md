@@ -16,7 +16,7 @@ An end-to-end analytics engineering solution built on publicly available NHS Bus
 
   NHS BSA Open Data        Python pipeline            bronze schema
   PCA Monthly CSVs  ──►    extractor.py       ──►    bronze_prescribing_raw
-  (Jan 2023–Dec 2024)      validator.py               (24 monthly loads,
+  (Jan 2023-Dec 2024)      validator.py               (24 monthly loads,
   ~24 CSV files            loader.py                   idempotent append)
   Open Government Licence
 
@@ -67,11 +67,11 @@ An end-to-end analytics engineering solution built on publicly available NHS Bus
 
 This platform is designed to answer five questions directly from the mart layer:
 
-1. **GLP-1 trend** — How has GLP-1 prescribing (semaglutide, liraglutide, dulaglutide) changed across ICB regions since 2022?
-2. **Cost drivers** — Which drugs are driving the biggest cost increases in NHS community prescribing?
-3. **Antidiabetic variation** — What is the prescribing variation between ICB regions for antidiabetic drugs?
-4. **Cost per item** — Which ICB regions have the highest cost per dispensed item?
-5. **National trend** — How has total national prescribing volume and cost trended month over month?
+1. **GLP-1 trend:** How has GLP-1 prescribing (semaglutide, liraglutide, dulaglutide) changed across ICB regions since 2022?
+2. **Cost drivers:** Which drugs are driving the biggest cost increases in NHS community prescribing?
+3. **Antidiabetic variation:** What is the prescribing variation between ICB regions for antidiabetic drugs?
+4. **Cost per item:** Which ICB regions have the highest cost per dispensed item?
+5. **National trend:** How has total national prescribing volume and cost trended month over month?
 
 ---
 
@@ -97,9 +97,9 @@ This platform is designed to answer five questions directly from the mart layer:
 - Publisher: NHS Business Services Authority
 - URL: https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-monthly-data
 - Coverage: Monthly CSV files for all drugs dispensed in community pharmacies in England
-- Licence: Open Government Licence v3.0 — free to use and redistribute
+- Licence: Open Government Licence v3.0, free to use and redistribute
 - Key fields: ICB code, ICB name, BNF chemical substance code and name, BNF product code and name, BNF chapter, BNF section, items dispensed, net ingredient cost
-- Volume: Approximately 300,000–400,000 rows per month across ~13,000 unique chemical substances
+- Volume: Approximately 300,000-400,000 rows per month across ~13,000 unique chemical substances
 
 This project ingests 24 months of data (January 2023 to December 2024).
 
@@ -145,7 +145,7 @@ This project ingests 24 months of data (January 2023 to December 2024).
                     │ is_current_record│
                     └──────────────────┘
 
-  Grain: fct_prescribing — one row per ICB × BNF chemical substance × month
+  Grain: one row per ICB × BNF chemical substance × month
 ```
 
 **Mart tables** (wide, denormalised, BI-ready):
@@ -160,11 +160,11 @@ This project ingests 24 months of data (January 2023 to December 2024).
 
 ## Key Engineering Decisions
 
-1. **DuckDB as the warehouse** — embedded, file-based, zero-infrastructure, full SQL analytics. Ideal for a portfolio project and local development. See [decisions.md](docs/decisions.md#duckdb-as-the-warehouse-layer).
-2. **ICB grain on the fact table** — balances analytical granularity with table size. Practice-level grain would produce ~10× more rows with limited additional value for ICB-level business questions. See [decisions.md](docs/decisions.md#icb-grain-vs-practice-grain).
-3. **SCD Type 2 for dim_icb** — ICBs replaced STPs in July 2022. The snapshot preserves historical geography so pre-2022 prescribing data retains the correct organisational context. See [decisions.md](docs/decisions.md#scd-type-2-for-icb-dimension).
-4. **Incremental materialisation on fct_prescribing** — monthly prescription data never changes after publication. Append-only incremental avoids re-processing 24 months of data on each dbt run. See [decisions.md](docs/decisions.md#incremental-materialisation-on-fct_prescribing).
-5. **Mart layer as a separate gold sublayer** — separates stable dimensional models from analytical aggregates that change as business questions evolve. See [decisions.md](docs/decisions.md#mart-tables-as-a-separate-gold-layer).
+1. **DuckDB as the warehouse:** embedded, file-based, zero-infrastructure, full SQL analytics. No cloud accounts or servers required. See [decisions.md](docs/decisions.md#duckdb-as-the-warehouse-layer).
+2. **ICB grain on the fact table:** balances analytical granularity with table size. Practice-level grain would produce ~10x more rows with limited additional value for the questions in scope. See [decisions.md](docs/decisions.md#icb-grain-vs-practice-grain).
+3. **SCD Type 2 for dim_icb:** ICBs replaced STPs in July 2022. The snapshot preserves historical geography so prescribing data retains the correct organisational context. See [decisions.md](docs/decisions.md#scd-type-2-for-icb-dimension).
+4. **Incremental materialisation on fct_prescribing:** monthly prescription data never changes after publication. Append-only incremental avoids re-processing 24 months of data on each dbt run. See [decisions.md](docs/decisions.md#incremental-materialisation-on-fct_prescribing).
+5. **Mart layer as a separate gold sublayer:** keeps stable dimensional models separate from analytical aggregates that change as business questions evolve. See [decisions.md](docs/decisions.md#mart-tables-as-a-separate-gold-layer).
 
 ---
 
@@ -191,7 +191,7 @@ pip install -r requirements.txt
 
 # Copy environment config
 cp .env.example .env
-# Edit .env — set DUCKDB_PATH and date range as needed
+# edit .env: set DUCKDB_PATH and date range as needed
 
 # Create data and log directories
 mkdir -p data logs
@@ -352,9 +352,9 @@ nhs-prescribing-intelligence/
 
 ## What Would Be Added With More Time
 
-- **Practice-level ingestion** — the NHSBSA also publishes practice-level data. Joining to GP practice characteristics (list size, deprivation index) would enable patient-normalised prescribing rates.
-- **Evidence.dev BI layer** — a lightweight, code-first BI tool that renders Markdown + SQL directly from the mart tables. Zero-infrastructure, deployable to GitHub Pages.
-- **Incremental snapshot backfill** — the current ICB snapshot captures changes from the point of first run. A backfill script would reconstruct historical STP→ICB transitions from the NHS ODS change history.
-- **dbt Semantic Layer** — exposing mart metrics via dbt metrics definitions for consistent cross-tool calculation of cost per item and GLP-1 share.
-- **Great Expectations integration** — row-level anomaly detection to flag months where national total items or cost deviates significantly from the trailing 3-month average.
-- **Alerting** — a lightweight script to post dbt test failures to a Slack channel or email, converting the CI gate into an operational monitoring tool.
+- **Practice-level ingestion:** the NHSBSA also publishes practice-level data. Joining to GP practice characteristics (list size, deprivation index) would enable patient-normalised prescribing rates.
+- **Evidence.dev BI layer:** a lightweight, code-first BI tool that renders Markdown + SQL directly from the mart tables. Zero-infrastructure, deployable to GitHub Pages.
+- **Incremental snapshot backfill:** the current ICB snapshot captures changes from the point of first run. A backfill script would reconstruct historical STP to ICB transitions from the NHS ODS change history.
+- **dbt Semantic Layer:** exposing mart metrics via dbt metrics definitions for consistent cross-tool calculation of cost per item and GLP-1 share.
+- **Great Expectations integration:** row-level anomaly detection to flag months where national total items or cost deviates significantly from the trailing 3-month average.
+- **Alerting:** a lightweight script to post dbt test failures to a Slack channel or email, converting the CI gate into an operational monitoring tool.

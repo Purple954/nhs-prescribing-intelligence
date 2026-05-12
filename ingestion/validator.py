@@ -123,7 +123,7 @@ class PrescribingDataValidator:
     def _check_not_empty(self, df: pd.DataFrame) -> None:
         if df.empty:
             raise ValidationError(
-                f"[{self._year_month}] DataFrame is empty — no rows to load"
+                f"[{self._year_month}] DataFrame is empty, no rows to load"
             )
 
     def _check_required_columns(self, df: pd.DataFrame) -> None:

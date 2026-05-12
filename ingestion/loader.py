@@ -111,7 +111,7 @@ class DuckDBLoader:
 
         if existing > 0:
             logger.info(
-                "Skipping month=%s — %d rows already loaded",
+                "Skipping month=%s: %d rows already loaded",
                 year_month, existing,
             )
             return 0

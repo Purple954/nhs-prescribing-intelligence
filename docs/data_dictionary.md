@@ -13,11 +13,11 @@ Calendar dimension. One row per calendar month covering January 2023 to December
 | `date_key` | INTEGER | Surrogate key in YYYYMM format (e.g. 202301). Join key for fct_prescribing. |
 | `year_month` | VARCHAR | Month as a YYYY-MM string (e.g. 2023-01). Human-readable join key. |
 | `year` | INTEGER | Calendar year (2023 or 2024). |
-| `month_number` | INTEGER | Calendar month number, 1–12. |
+| `month_number` | INTEGER | Calendar month number, 1-12. |
 | `month_name` | VARCHAR | Full month name (e.g. January). |
 | `month_short_label` | VARCHAR | Abbreviated label for charts (e.g. Jan 2023). |
-| `quarter` | INTEGER | Calendar quarter, 1–4. |
-| `financial_year` | VARCHAR | NHS financial year in YYYY/YY format. The NHS year runs April–March: April 2023–March 2024 = 2023/24. |
+| `quarter` | INTEGER | Calendar quarter, 1-4. |
+| `financial_year` | VARCHAR | NHS financial year in YYYY/YY format. The NHS year runs April to March: April 2023 to March 2024 = 2023/24. |
 | `is_complete_month` | BOOLEAN | True for all months in the ingestion window. Useful for filtering partial months when the window is extended. |
 
 ---
@@ -90,7 +90,7 @@ Monthly GLP-1 prescribing trend by ICB. Grain: one row per ICB × calendar month
 | `glp1_cost_gbp` | DECIMAL | NIC for GLP-1 items in GBP. |
 | `total_items` | INTEGER | All items dispensed by this ICB in this month. |
 | `total_cost_gbp` | DECIMAL | NIC for all items in GBP. |
-| `glp1_share_pct` | DECIMAL | GLP-1 items as a percentage of total items (0–100). |
+| `glp1_share_pct` | DECIMAL | GLP-1 items as a percentage of total items (0-100). |
 | `mom_glp1_items_change` | INTEGER | Absolute change in GLP-1 items vs prior month. NULL for first month per ICB. |
 | `mom_glp1_cost_change_gbp` | DECIMAL | Absolute change in GLP-1 NIC vs prior month. |
 | `mom_glp1_items_pct_change` | DECIMAL | Percentage change in GLP-1 items vs prior month. |

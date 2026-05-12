@@ -14,7 +14,7 @@ The platform is a batch analytics pipeline that ingests monthly NHS prescription
 
 **NHS BSA Prescription Cost Analysis (PCA) Monthly Data**
 
-The NHS Business Services Authority publishes monthly CSVs covering all drugs dispensed through community pharmacies in England. Each file contains approximately 300,000–400,000 rows at the ICB × BNF product level.
+The NHS Business Services Authority publishes monthly CSVs covering all drugs dispensed through community pharmacies in England. Each file contains approximately 300,000-400,000 rows at the ICB × BNF product level.
 
 The dataset is hosted on an NHSBSA-managed CKAN portal. Download URLs are not stable across publication cycles, so the ingestion layer uses the CKAN `package_show` API to discover the correct URL for each requested month at runtime.
 
@@ -87,33 +87,33 @@ A single view (`bronze_prescribing_raw`) that acts as a passthrough over the raw
 
 Three tables materialised on each dbt run:
 
-- **`silver_prescribing`** — Casts all VARCHAR source columns to appropriate types, derives `bnf_chapter_code` and `bnf_section_code` from the BNF code, and filters zero-item rows. Adds a `row_hash` for deduplication audits.
-- **`silver_drug_reference`** — Deduplicated chemical substance reference, one row per BNF chem code. Derives `is_glp1_agonist`, `is_antidiabetic`, and `drug_type` from BNF section and substance code.
-- **`silver_icb_reference`** — Deduplicated ICB reference with `nhs_region_name` derived from the ODS code lookup.
+- **`silver_prescribing`:** casts all VARCHAR source columns to appropriate types, derives `bnf_chapter_code` and `bnf_section_code` from the BNF code, and filters zero-item rows. Adds a `row_hash` for deduplication audits.
+- **`silver_drug_reference`:** deduplicated chemical substance reference, one row per BNF chem code. Derives `is_glp1_agonist`, `is_antidiabetic`, and `drug_type` from BNF section and substance code.
+- **`silver_icb_reference`:** deduplicated ICB reference with `nhs_region_name` derived from the ODS code lookup.
 
 ### Snapshot (`snapshots/`)
 
 `snap_icb_reference` implements SCD Type 2 over `silver_icb_reference` using dbt's `check` strategy. It tracks changes to `icb_name` and `nhs_region_name` and preserves historical versions with `dbt_valid_from` / `dbt_valid_to` timestamps. The snapshot must be run after silver and before the gold models that depend on `dim_icb`.
 
-### Gold — Dimensions (`models/gold/`)
+### Gold: Dimensions (`models/gold/`)
 
 Three dimension tables:
 
-- **`dim_date`** — 24-row calendar spine (one row per month) generated from DuckDB's `generate_series`. Includes financial year and quarter.
-- **`dim_drug`** — BNF chemical substance dimension with MD5 surrogate key and GLP-1 / antidiabetic classification flags.
-- **`dim_icb`** — ICB dimension read from the SCD Type 2 snapshot. Each version has a surrogate key; `is_current_record = true` identifies the active row.
+- **`dim_date`:** 24-row calendar spine (one row per month) generated from DuckDB's `generate_series`. Includes financial year and quarter.
+- **`dim_drug`:** BNF chemical substance dimension with MD5 surrogate key and GLP-1 / antidiabetic classification flags.
+- **`dim_icb`:** ICB dimension read from the SCD Type 2 snapshot. Each version has a surrogate key; `is_current_record = true` identifies the active row.
 
-### Gold — Fact Table
+### Gold: Fact Table
 
-- **`fct_prescribing`** — Incremental, append-only fact table at ICB × BNF chemical substance × month grain. Aggregates from product-level silver to chemical-substance level and joins to all three dimensions to resolve surrogate keys. On incremental runs, months already represented in `date_key` are skipped.
+- **`fct_prescribing`:** incremental, append-only fact table at ICB × BNF chemical substance × month grain. Aggregates from product-level silver to chemical-substance level and joins to all three dimensions to resolve surrogate keys. On incremental runs, months already in `date_key` are skipped.
 
-### Gold — Marts
+### Gold: Marts
 
 Three wide denormalised tables for direct BI consumption:
 
-- **`mart_glp1_trend`** — Monthly GLP-1 prescribing by ICB with MoM and YoY window function calculations.
-- **`mart_icb_comparison`** — Annual summary per ICB with cost per item and GLP-1 share league tables.
-- **`mart_drug_cost_drivers`** — BNF section cost ranked by total spend and YoY growth within each NHS financial year.
+- **`mart_glp1_trend`:** monthly GLP-1 prescribing by ICB with MoM and YoY window function calculations.
+- **`mart_icb_comparison`:** annual summary per ICB with cost per item and GLP-1 share league tables.
+- **`mart_drug_cost_drivers`:** BNF section cost ranked by total spend and YoY growth within each NHS financial year.
 
 ### Macros
 
@@ -145,9 +145,9 @@ Tests run at two levels.
 Generic schema tests (not_null, unique, accepted_values, relationships, dbt_expectations ranges) are declared in schema.yml files across all layers. Total: 45+ tests.
 
 Three custom singular tests return rows that indicate failures:
-- `assert_no_negative_items.sql` — fct_prescribing rows with items_dispensed < 0
-- `assert_no_negative_cost.sql` — fct_prescribing rows with net_ingredient_cost_gbp < 0
-- `assert_glp1_flag_valid.sql` — dim_drug rows where the GLP-1 flag disagrees with the BNF code
+- `assert_no_negative_items.sql`: fct_prescribing rows with items_dispensed < 0
+- `assert_no_negative_cost.sql`: fct_prescribing rows with net_ingredient_cost_gbp < 0
+- `assert_glp1_flag_valid.sql`: dim_drug rows where the GLP-1 flag disagrees with the BNF code
 
 ---
 
@@ -159,11 +159,11 @@ GitHub Actions workflow triggered on push and pull request to main.
 1. Install Python 3.11 and pip dependencies
 2. Run Python unit tests (`pytest ingestion/tests/`)
 3. Write a CI `profiles.yml` pointing to a temporary DuckDB file
-4. `dbt seed` — loads `ci_prescribing_sample.csv` (1,000 synthetic rows, no live downloads)
-5. `dbt run --select bronze silver` — materialises bronze view and silver tables
-6. `dbt snapshot` — runs `snap_icb_reference` against silver ICB reference
-7. `dbt run --select gold` — materialises dimensions, fact, and marts
-8. `dbt test` — runs all generic and singular tests
+4. `dbt seed`: loads `ci_prescribing_sample.csv` (1,000 synthetic rows, no live downloads)
+5. `dbt run --select bronze silver`: materialises bronze view and silver tables
+6. `dbt snapshot`: runs `snap_icb_reference` against silver ICB reference
+7. `dbt run --select gold`: materialises dimensions, fact, and marts
+8. `dbt test`: runs all generic and singular tests
 
 All dbt commands pass `--vars '{"use_ci_seed": true}'`, which redirects `bronze_prescribing_raw` to the seed. On failure, dbt logs and `run_results.json` are uploaded as workflow artefacts.
 
